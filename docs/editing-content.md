@@ -20,10 +20,16 @@ to change words.
 
 ## Farsi conventions (course standard)
 
-- Formal-educational tone.
+- Formal-educational tone, addressed to the learner.
+- **Specialized terms stay in English** inside Farsi text: `Language Model`, `model`,
+  `token`, `chunk`, `prompt`, `context`, `chatbot`, `agent`, `environment`, `loop`,
+  `simulated thinking`, `Train of thought`, `Generative AI`, `attention`, `sandbox`,
+  `hallucination`, `Large language model (LLM)`. Keep `هوش مصنوعی` (AI) and everyday
+  vocabulary in Farsi.
 - Persian numerals in prose (۰۱۲۳۴۵۶۷۸۹): «۲ ساعته», «۴۱ درصد».
 - Diagram/animation internals keep Latin digits and `direction: ltr`.
 - Do not translate technical anchors (LLM, MCP, Python, C++) — keep them in Latin.
+- Attach Persian suffixes to Latin words with a ZWNJ (U+200C): `agent‌ها`, `model‌ای`.
 
 ## Glossary links in text
 

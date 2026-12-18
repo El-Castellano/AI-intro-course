@@ -36,7 +36,10 @@ machine (npm blocks esbuild's postinstall by default).
 - **Every string must exist in both `en` and `fa`.** Option arrays must stay the
   same length/order in both languages (index = answer key).
 - Farsi: formal-educational tone, **Persian numerals in prose** (۰۱۲۳); diagram
-  internals keep Latin digits. Technical anchors (LLM, MCP, Python) stay Latin.
+  internals keep Latin digits. **Specialized terms stay in English inside Farsi text**
+  (Language Model, model, token, chunk, prompt, context, chatbot, agent, environment,
+  loop, simulated thinking, Train of thought, Generative AI, attention, sandbox);
+  `هوش مصنوعی` (AI) and everyday words stay Farsi. Attach suffixes with ZWNJ (`agent‌ها`).
 - Diagram frames are forced `direction: ltr` (`.viz-frame`); Persian text inside
   uses `unicode-bidi: plaintext`. Do not "fix" this by flipping diagrams per locale.
 - Chapter template is fixed: objectives → blocks → animation(s) → final quiz (recap

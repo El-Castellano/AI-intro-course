@@ -18,7 +18,7 @@ export const eras: Era[] = [
   },
   {
     id: 'machine-language',
-    label: { en: 'Machine language', fa: 'زبان ماشین' },
+    label: { en: 'Machine language', fa: 'Machine language' },
     who: { en: 'Specialists who speak the machine’s raw language', fa: 'متخصصانی که زبان خام ماشین را می‌دانند' },
     agency: 1,
   },
@@ -30,38 +30,38 @@ export const eras: Era[] = [
   },
   {
     id: 'assembly',
-    label: { en: 'Assembly', fa: 'اسمبلی' },
+    label: { en: 'Assembly', fa: 'Assembly' },
     who: { en: 'Programmers, with readable mnemonics', fa: 'برنامه‌نویسان، با نمادهای خوانا' },
     agency: 3,
   },
   {
     id: 'c',
-    label: { en: 'C', fa: 'زبان C' },
+    label: { en: 'C', fa: 'C' },
     who: { en: 'Programmers, closer to plain logic', fa: 'برنامه‌نویسان، نزدیک‌تر به منطق ساده' },
     agency: 4,
   },
   {
     id: 'cpp',
-    label: { en: 'C++', fa: 'زبان C++' },
+    label: { en: 'C++', fa: 'C++' },
     who: { en: 'Programmers who accept complexity for control', fa: 'برنامه‌نویسانی که پیچیدگی را به‌ازای کنترل می‌پذیرند' },
     agency: 5,
   },
   {
     id: 'python',
-    label: { en: 'Python', fa: 'پایتون' },
+    label: { en: 'Python', fa: 'Python' },
     who: { en: 'Far more people, close to natural language', fa: 'افراد بسیار بیشتر، نزدیک به زبان طبیعی' },
     agency: 6,
   },
   {
     id: 'genai',
-    label: { en: 'Generative AI', fa: 'هوش مصنوعی تولیدی' },
+    label: { en: 'Generative AI', fa: 'Generative AI' },
     who: { en: 'Anyone who can describe the goal', fa: 'هرکسی که بتواند هدف را توصیف کند' },
     agency: 7,
   },
   {
     id: 'environment',
-    label: { en: '…and an environment', fa: '…و یک محیط' },
-    who: { en: 'Anyone — the machine then acts on its own', fa: 'هرکس — سپس ماشین خودش اقدام می‌کند' },
+    label: { en: '…and an environment', fa: '…و یک environment' },
+    who: { en: 'Anyone — the machine then acts on its own', fa: 'هر کس — سپس ماشین خودش اقدام می‌کند' },
     agency: 8,
   },
 ]
@@ -117,20 +117,20 @@ export const thoughtSteps: Bi[] = [
 export const loopStages: { id: 'observe' | 'think' | 'act'; text: Bi }[] = [
   {
     id: 'observe',
-    text: { en: 'See what the environment holds right now.', fa: 'دیدن آنچه محیط اکنون در خود دارد.' },
+    text: { en: 'See what the environment holds right now.', fa: 'دیدن آنچه environment اکنون در خود دارد.' },
   },
   {
     id: 'think',
     text: {
       en: 'Plan the next move (simulated thinking).',
-      fa: 'برنامه‌ریزی حرکت بعدی (تفکر شبیه‌سازی‌شده).',
+      fa: 'برنامه‌ریزی حرکت بعدی (simulated thinking).',
     },
   },
   {
     id: 'act',
     text: {
       en: 'Do something that changes the environment.',
-      fa: 'انجام کاری که محیط را تغییر دهد.',
+      fa: 'انجام کاری که environment را تغییر دهد.',
     },
   },
 ]
@@ -220,8 +220,8 @@ export const kindExamples: Record<'deterministic' | 'scientific' | 'generative',
     output: { en: 'Shortest route: A→C→D', fa: 'کوتاه‌ترین مسیر: A→C→D' },
   },
   generative: {
-    input: { en: 'Prompt: a haiku about flight', fa: 'پرامپت: هایکویی درباره پرواز' },
-    machine: { en: 'Predict next chunk, repeat', fa: 'پیش‌بینی تکه بعدی، تکرار' },
+    input: { en: 'Prompt: a haiku about flight', fa: 'Prompt: هایکویی درباره پرواز' },
+    machine: { en: 'Predict next chunk, repeat', fa: 'پیش‌بینی chunk بعدی، تکرار' },
     machineSub: { en: 'score candidates → pick → feed back', fa: 'امتیازدهی ← انتخاب ← بازخورد' },
     output: {
       en: '“wings lift the morning — clouds step aside for one breath”',
@@ -235,8 +235,8 @@ export const shortLabels: Record<string, Bi> = {
   'what-is-ai': { en: 'What is AI?', fa: 'AI چیست؟' },
   language: { en: 'Language', fa: 'زبان' },
   history: { en: 'History', fa: 'تاریخچه' },
-  thinking: { en: 'Thinking', fa: 'تفکر' },
-  agents: { en: 'Agents', fa: 'عامل‌ها' },
+  thinking: { en: 'Thinking', fa: 'Thinking' },
+  agents: { en: 'Agents', fa: 'Agent‌ها' },
   recap: { en: 'Recap', fa: 'مرور' },
   roadmap: { en: 'Next', fa: 'ادامه' },
 }
