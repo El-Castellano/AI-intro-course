@@ -39,6 +39,10 @@ jobs:
 
       - run: npm run build
 
+      # One-time repo setup required before the first successful run:
+      # Settings → Pages → Build and deployment → Source: "GitHub Actions".
+      # (configure-pages 404s until the Pages site exists; the enablement
+      # parameter needs a non-GITHUB_TOKEN token, so we don't use it.)
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
