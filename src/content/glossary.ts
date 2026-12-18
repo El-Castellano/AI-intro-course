@@ -10,7 +10,7 @@ export const glossary: GlossaryEntry[] = [
     id: 'ai',
     term: { en: 'Artificial intelligence (AI)', fa: 'هوش مصنوعی (AI)' },
     def: {
-      en: 'The scientific and engineering field of making machines perform tasks that traditionally required intelligence: searching, planning, recognizing patterns, deciding.',
+      en: 'The scientific and engineering field of making machines perform tasks that traditionally required intelligence: searching, planning, recognizing patterns, learning from data, and deciding.',
       fa: 'حوزه علمی و مهندسی ساخت ماشینی برای انجام وظایفی که سنتاً به هوش نیاز داشتند: جست‌وجو، برنامه‌ریزی، الگوشناسی، تصمیم‌گیری.',
     },
   },

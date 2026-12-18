@@ -42,19 +42,19 @@ export const chRecap: Chapter = {
     },
     options: {
       en: [
-        'The model estimates likely continuations and can be confidently wrong.',
         'The model looks up the correct answer in a table of facts.',
+        'The model estimates likely continuations and can be confidently wrong.',
         'Agents and chatbots are the same thing with different names.',
         'Simulated thinking means the model has human consciousness.',
       ],
       fa: [
-        'model ادامه‌های محتمل را تخمین می‌زند و می‌تواند با اطمینان اشتباه کند.',
         'model پاسخ درست را در جدولی از واقعیت‌ها جست‌وجو می‌کند.',
+        'model ادامه‌های محتمل را تخمین می‌زند و می‌تواند با اطمینان اشتباه کند.',
         'agent و chatbot یک چیزند با نام‌های متفاوت.',
         'simulated thinking یعنی model آگاهی انسانی دارد.',
       ],
     },
-    answer: 0,
+    answer: 1,
     explain: {
       en: 'Prediction with uncertainty is the honest description. Fluency is not knowledge, which is why checking important outputs still matters.',
       fa: 'prediction همراه با عدم قطعیت، توصیف درستی است. روانی سخن گفتن، دانش نیست؛ به همین دلیل بررسی خروجی‌های مهم همچنان لازم است.',

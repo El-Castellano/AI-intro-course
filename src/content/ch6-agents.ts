@@ -10,34 +10,34 @@ export const chAgents: Chapter = {
   },
   objectives: {
     en: [
-      'List the four parts of an agent: model, simulated thinking, environment, decisions/actions.',
+      'Name the parts of an agent: model, environment, decisions/actions, and a loop — plus simulated thinking when it plans.',
       'Walk the agent loop: observe → think → act → observe.',
       'Explain how an agent with an environment produces something — not just answers.',
     ],
     fa: [
-      'چهار بخش agent را نام ببرید: model، simulated thinking، environment، تصمیم‌ها/اقدام‌ها.',
+      'بخش‌های agent را نام ببرید: model، environment، تصمیم‌ها/اقدام‌ها و یک loop — به‌علاوه simulated thinking وقتی برنامه‌ریزی می‌کند.',
       'Agent loop را گام‌به‌گام مرور کنید: مشاهده ← تفکر ← اقدام ← مشاهده.',
       'توضیح دهید agent‌ای که environment دارد چیزی تولید می‌کند — نه فقط پاسخ.',
     ],
   },
   blocks: [
     { t: 'p', text: {
-      en: 'Everything so far was an ingredient list. Now we assemble them. An {{agent}} is a model plus simulated thinking, placed inside an {{environment}} where it makes decisions and takes actions — then sees what changed and goes around again.',
-      fa: 'همه چیز تا اینجا فهرست مواد اولیه بود. حالا آن‌ها را کنار هم می‌چینیم. یک {{agent}} یعنی یک model به‌همراه simulated thinking، که درون یک {{environment}} قرار گرفته و در آنجا تصمیم می‌گیرد و اقدام می‌کند — سپس می‌بیند چه چیزی عوض شده و چرخه از نو آغاز می‌شود.',
+      en: 'Everything so far was an ingredient list. Now we assemble them. An {{agent}} is a model placed inside an {{environment}} where it makes decisions and takes actions in a loop — then sees what changed and goes around again. Simulated thinking is the planning layer that can be switched on top.',
+      fa: 'همه چیز تا اینجا فهرست مواد اولیه بود. حالا آن‌ها را کنار هم می‌چینیم. یک {{agent}} یعنی یک model که درون یک {{environment}} قرار گرفته و در یک loop تصمیم می‌گیرد و اقدام می‌کند — سپس می‌بیند چه چیزی عوض شده و چرخه از نو آغاز می‌شود. Simulated thinking لایهٔ برنامه‌ریزی است که می‌توان روی آن روشنش کرد.',
     } },
-    { t: 'h', text: { en: 'The four parts', fa: 'چهار بخش' } },
+    { t: 'h', text: { en: 'The parts of an agent', fa: 'بخش‌های agent' } },
     { t: 'ul', items: {
       en: [
         'Model — the language engine that turns context into a plausible next step.',
-        'Simulated thinking — chains of reasoning that plan before acting.',
         'Environment — the place the agent observes and where its actions have effects (files, sensors, a hangar, a web page).',
         'Decisions and actions — choices that change the environment, not just the conversation.',
+        'Simulated thinking (optional planning layer) — chains of reasoning that plan ahead; switch it off and the agent only reacts.',
       ],
       fa: [
         'Model — موتور زبانی که context را به گام بعدی محتمل تبدیل می‌کند.',
-        'Simulated thinking — زنجیره‌های استدلال که پیش از اقدام، برنامه می‌سازند.',
         'Environment — جایی که agent مشاهده می‌کند و اقدام‌هایش در آنجا اثر می‌گذارد (پرونده‌ها، حسگرها، یک آشیانه، یک صفحه وب).',
         'تصمیم‌ها و اقدام‌ها — انتخاب‌هایی که خود environment را عوض می‌کنند، نه فقط گفت‌وگو را.',
+        'Simulated thinking (لایهٔ برنامه‌ریزی اختیاری) — زنجیره‌های استدلال برای برنامه‌ریزی جلوتر؛ خاموشش کنید و agent فقط واکنش نشان می‌دهد.',
       ],
     } },
     { t: 'h', text: { en: 'The loop', fa: 'Agent loop' } },
@@ -51,12 +51,12 @@ export const chAgents: Chapter = {
       fa: 'نمونه جاری ما رنگ و بویی هوافضایی دارد: یک agent بازرسی پهپاد در یک آشیانه. نقاط علامت‌گذاری‌شده روی هواپیما را می‌بیند، درباره اینکه کدام نقطه را بعدی بررسی کند فکر می‌کند، با حرکت دادن دوربین اقدام می‌کند — و environment با آنچه دوربین می‌بیند پاسخ می‌دهد. پس از چند loop، خروجی یک گزارش بازرسی کامل است. agent فقط کار را توصیف نکرد؛ کار را انجام داد.',
     } },
     { t: 'note', text: {
-      en: 'A chatbot is a model plus a conversation. An agent adds the loop and the environment — that is the whole difference, and it is a big one.',
-      fa: 'یک chatbot یعنی یک model به‌علاوه یک گفت‌وگو. agent یک loop و یک environment هم اضافه می‌کند — همین تفاوت کل ماجراست، و تفاوت بزرگی است.',
+      en: 'A plain chatbot is a model plus a conversation: it answers. Modern assistants blur the line by calling tools — but the clean difference is that an agent runs a loop in an environment and produces changes beyond the reply.',
+      fa: 'یک chatbot ساده یعنی یک model به‌علاوهٔ یک گفت‌وگو: پاسخ می‌دهد. دستیارهای امروزی با صدا زدن tools این مرز را محو می‌کنند — اما تفاوت روشن این است که agent یک loop را در یک environment اجرا می‌کند و تغییراتی فراتر از پاسخ تولید می‌کند.',
     } },
     { t: 'key', text: {
-      en: 'An agent = model + simulated thinking + environment + decisions/actions, repeated in a loop. It observes, thinks, acts — and the environment reports back so the next observation is different.',
-      fa: 'agent = model + simulated thinking + environment + تصمیم‌ها/اقدام‌ها، تکرارشونده در یک loop. مشاهده می‌کند، فکر می‌کند، اقدام می‌کند — و environment گزارش می‌دهد تا مشاهده بعدی فرق کند.',
+      en: 'An agent = model + environment + decisions/actions, repeated in a loop. It observes, thinks, acts — and the environment reports back so the next observation is different. Simulated thinking is what lets it plan ahead rather than only react.',
+      fa: 'agent = model + environment + تصمیم‌ها/اقدام‌ها، تکرارشونده در یک loop. مشاهده می‌کند، فکر می‌کند، اقدام می‌کند — و environment گزارش می‌دهد تا مشاهدهٔ بعدی فرق کند. Simulated thinking همان چیزی است که به آن اجازه می‌دهد به‌جای واکنش صرف، جلوتر را برنامه‌ریزی کند.',
     } },
   ],
   check: {
@@ -66,19 +66,19 @@ export const chAgents: Chapter = {
     },
     options: {
       en: [
-        'A chatbot — not yet an agent.',
         'A fully autonomous agent.',
         'A deterministic system.',
         'A train of thought.',
+        'A chatbot — not yet an agent.',
       ],
       fa: [
-        'یک chatbot — هنوز agent نیست.',
         'یک agent کاملاً خودمختار.',
         'یک سامانه قطعی.',
         'یک Train of thought.',
+        'یک chatbot — هنوز agent نیست.',
       ],
     },
-    answer: 0,
+    answer: 3,
     explain: {
       en: 'Without an environment to observe and act in, there is no loop and nothing is produced beyond the reply. Adding environment + loop is exactly what turns a chatbot into an agent.',
       fa: 'بدون environment‌ای برای مشاهده و اقدام در آن، نه loop‌ای هست و نه چیزی جز همان پاسخ تولید می‌شود. افزودن environment + loop دقیقاً همان چیزی است که یک chatbot را به agent تبدیل می‌کند.',

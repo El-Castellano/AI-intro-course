@@ -28,8 +28,8 @@ export const misconceptions: Misconception[] = [
     id: 'agents-chatbots',
     myth: { en: '“Agents are just chatbots.”', fa: '«Agent‌ها همان chatbot‌ها هستند.»' },
     truth: {
-      en: 'A chatbot only answers. An agent adds a loop and an environment: it observes, acts, and produces something beyond the reply.',
-      fa: 'chatbot فقط پاسخ می‌دهد. agent یک loop و یک environment اضافه می‌کند: مشاهده می‌کند، اقدام می‌کند و چیزی فراتر از پاسخ تولید می‌کند.',
+      en: 'A plain chatbot is a model plus a conversation: it answers. An agent adds a loop and an environment: it observes, acts, and produces something beyond the reply. (Modern assistants blur the line by calling tools — see the follow-on courses.)',
+      fa: 'یک chatbot ساده یعنی model به‌همراه یک گفت‌وگو: پاسخ می‌دهد. agent یک loop و یک environment اضافه می‌کند: مشاهده می‌کند، اقدام می‌کند و چیزی فراتر از پاسخ تولید می‌کند. (دستیارهای امروزی با صدا زدن tools این مرز را محو می‌کنند — دوره‌های بعدی را ببینید.)',
     },
   },
   {
@@ -71,10 +71,10 @@ export const finalQuiz: QuizQuestion[] = [
       fa: 'یک ترموستات زیر دمای تنظیم‌شده، هر بار و دقیقاً یکسان، گرمایش را روشن می‌کند. آن چیست؟',
     },
     options: {
-      en: ['A deterministic system', 'Generative AI', 'An agent', 'A language model'],
-      fa: ['یک سامانه قطعی', 'Generative AI', 'یک agent', 'یک Language Model'],
+      en: ['Generative AI', 'A deterministic system', 'An agent', 'A language model'],
+      fa: ['Generative AI', 'یک سامانه قطعی', 'یک agent', 'یک Language Model'],
     },
-    answer: 0,
+    answer: 1,
     explain: {
       en: 'Fixed rules, same input → same output: deterministic. No learning, no generation, no loop.',
       fa: 'قواعد ثابت، همان ورودی ← همان خروجی: deterministic. نه یادگیری در کار است، نه تولید، نه loop.',
@@ -88,19 +88,19 @@ export const finalQuiz: QuizQuestion[] = [
     },
     options: {
       en: [
-        'A system writing a new short story from a prompt',
         'A spreadsheet formula',
         'A shortest-path route planner',
+        'A system writing a new short story from a prompt',
         'A payroll script',
       ],
       fa: [
-        'سامانه‌ای که از یک prompt داستان کوتاه جدیدی می‌نویسد',
         'فرمول صفحه‌گسترده',
         'مسیریاب کوتاه‌ترین مسیر',
+        'سامانه‌ای که از یک prompt داستان کوتاه جدیدی می‌نویسد',
         'برنامه حقوق',
       ],
     },
-    answer: 0,
+    answer: 2,
     explain: {
       en: 'It creates novel text from learned patterns — the defining trait of generative AI.',
       fa: 'متن تازه‌ای از الگوهای آموخته‌شده می‌سازد — ویژگی تعیین‌کننده Generative AI.',
@@ -114,19 +114,19 @@ export const finalQuiz: QuizQuestion[] = [
     },
     options: {
       en: [
-        'Predicts a likely next chunk of text from the context',
         'Searches a fact database for the correct answer',
         'Reads the whole internet live',
         'Waits for a human to confirm each word',
+        'Predicts a likely next chunk of text from the context',
       ],
       fa: [
-        'یک chunk بعدی محتمل را از context پیش‌بینی می‌کند',
         'در یک database دنبال پاسخ درست می‌گردد',
         'کل اینترنت را به‌صورت زنده می‌خواند',
         'منتظر تأیید انسان برای هر واژه می‌ماند',
+        'یک chunk بعدی محتمل را از context پیش‌بینی می‌کند',
       ],
     },
-    answer: 0,
+    answer: 3,
     explain: {
       en: 'Score candidates from context, pick one, append it, repeat. Prediction, not lookup.',
       fa: 'امتیازدهی به گزینه‌ها از context، انتخاب، افزودن، تکرار. prediction، نه جست‌وجو.',
@@ -166,19 +166,19 @@ export const finalQuiz: QuizQuestion[] = [
     },
     options: {
       en: [
-        'The model’s own previous output, as the next input',
         'A human expert’s correction each time',
         'A random unrelated sentence',
+        'The model’s own previous output, as the next input',
         'Nothing — the answer appears in one shot',
       ],
       fa: [
-        'خروجی قبلی خودِ model، به‌عنوان ورودی بعدی',
         'تصحیح یک متخصص انسانی در هر مرحله',
         'یک جمله تصادفی و نامرتبط',
+        'خروجی قبلی خودِ model، به‌عنوان ورودی بعدی',
         'هیچ — پاسخ در یک نوبت ظاهر می‌شود',
       ],
     },
-    answer: 0,
+    answer: 2,
     explain: {
       en: 'Output → input, one link at a time. That feedback loop is what builds the chain — simulated thinking.',
       fa: 'خروجی ← ورودی، گام به گام. همین loop بازخورد زنجیره را می‌سازد — simulated thinking.',
@@ -192,22 +192,22 @@ export const finalQuiz: QuizQuestion[] = [
     },
     options: {
       en: [
-        'An environment to observe and act in, run inside a loop',
         'A longer system prompt',
         'A larger number of parameters',
         'Being connected to the internet',
+        'An environment to observe and act in, run inside a loop',
       ],
       fa: [
-        'یک environment برای مشاهده و اقدام، که در یک loop اجرا شود',
         'یک prompt سیستمی بلندتر',
         'تعداد پارامترهای بیشتر',
         'اتصال به اینترنت',
+        'یک environment برای مشاهده و اقدام، که در یک loop اجرا شود',
       ],
     },
-    answer: 0,
+    answer: 3,
     explain: {
-      en: 'Model + simulated thinking + environment + decisions/actions, repeated. Without the environment and the loop, it is still just a chatbot.',
-      fa: 'model + simulated thinking + environment + تصمیم‌ها/اقدام‌ها، تکرارشونده. بدون environment و loop، همچنان فقط یک chatbot است.',
+      en: 'Model + environment + decisions/actions, repeated in a loop — with simulated thinking as the planning layer. Without the environment and the loop, it is still just a chatbot.',
+      fa: 'model + environment + تصمیم‌ها/اقدام‌ها، تکرارشونده در یک loop — و simulated thinking به‌عنوان لایهٔ برنامه‌ریزی. بدون environment و loop، همچنان فقط یک chatbot است.',
     },
   },
   {
@@ -218,19 +218,19 @@ export const finalQuiz: QuizQuestion[] = [
     },
     options: {
       en: [
-        'Observe → think → act → observe',
         'Act → observe → think → act',
+        'Observe → think → act → observe',
         'Think → act → think → act',
         'Observe → act → think → act',
       ],
       fa: [
-        'مشاهده ← تفکر ← اقدام ← مشاهده',
         'اقدام ← مشاهده ← تفکر ← اقدام',
+        'مشاهده ← تفکر ← اقدام ← مشاهده',
         'تفکر ← اقدام ← تفکر ← اقدام',
         'مشاهده ← اقدام ← تفکر ← اقدام',
       ],
     },
-    answer: 0,
+    answer: 1,
     explain: {
       en: 'You must see the world first, decide what to do, do it — then look again, because your action changed things.',
       fa: 'اول باید دنیا را ببینید، تصمیم بگیرید، اقدام کنید — و دوباره نگاه کنید، چون اقدام شما چیزها را عوض کرده است.',

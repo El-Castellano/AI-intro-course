@@ -32,7 +32,7 @@ export const chWelcome: Chapter = {
         'A short, analogy-level picture of how a language model handles text.',
         'The road from human calculators to modern programming — and toward giving machines agency.',
         'Simulated thinking: how a model chains its own output into a train of thought.',
-        'Agents: model + simulated thinking + environment + actions, wrapped in a loop.',
+        'Agents: model + environment + actions wrapped in a loop — plus simulated thinking when the agent plans.',
         'Common misconceptions, plus a short quiz to check yourself.',
       ],
       fa: [
@@ -40,7 +40,7 @@ export const chWelcome: Chapter = {
         'یک تصویر کوتاه در حد تشبیه از نحوه کار یک Language Model با متن.',
         'مسیر از ماشین‌حساب‌های انسانی تا زبان‌های برنامه‌نویسی مدرن — و تا واگذاری agency به ماشین.',
         'Simulated thinking: چگونه model خروجی خود را به Train of thought تبدیل می‌کند.',
-        'Agent‌ها: model + simulated thinking + environment + اقدام‌ها، در یک loop.',
+        'Agent‌ها: model + environment + اقدام‌ها در یک loop — و simulated thinking وقتی agent برنامه‌ریزی می‌کند.',
         'باورهای نادرست رایج و یک آزمون کوتاه برای سنجش خود.',
       ],
     } },
@@ -71,19 +71,19 @@ export const chWelcome: Chapter = {
     },
     options: {
       en: [
-        'Explaining how an agent’s observe–think–act loop works',
         'Deriving the softmax function step by step',
-        'Datacenter cooling and power budgets',
+        'Explaining how an agent’s observe–think–act loop works',
         'Fine-tuning a model on your own GPU',
+        'Datacenter cooling and power budgets',
       ],
       fa: [
-        'توضیح چگونگی loop مشاهده–تفکر–اقدام یک agent',
         'استخراج گام‌به‌گام تابع softmax',
-        'خنک‌سازی و بودجه برق datacenter',
+        'توضیح چگونگی loop مشاهده–تفکر–اقدام یک agent',
         'Fine-tune کردن یک model روی GPU خودتان',
+        'خنک‌سازی و بودجه برق datacenter',
       ],
     },
-    answer: 0,
+    answer: 1,
     explain: {
       en: 'The agent loop is the heart of this course. The other three belong to the math, infrastructure, and hands-on tracks — later courses.',
       fa: 'Agent loop قلب این دوره است. سه مورد دیگر به مسیرهای ریاضی، زیرساخت و تمرین عملی تعلق دارند — دوره‌های بعدی.',

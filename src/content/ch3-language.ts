@@ -65,19 +65,19 @@ export const chLanguage: Chapter = {
     },
     options: {
       en: [
-        'The chosen chunk is appended and becomes part of the input for the next prediction.',
         'The model searches a database for a stored answer.',
         'The model stops and waits for a human to verify it.',
         'The chunk is discarded and the sentence restarts.',
+        'The chosen chunk is appended and becomes part of the input for the next prediction.',
       ],
       fa: [
-        'chunk انتخاب‌شده افزوده می‌شود و بخشی از ورودی prediction بعدی می‌شود.',
         'model در یک database به دنبال پاسخ ذخیره‌شده می‌گردد.',
         'model متوقف می‌شود و منتظر تأیید انسان می‌ماند.',
         'chunk دور انداخته می‌شود و جمله از نو شروع می‌شود.',
+        'chunk انتخاب‌شده افزوده می‌شود و بخشی از ورودی prediction بعدی می‌شود.',
       ],
     },
-    answer: 0,
+    answer: 3,
     explain: {
       en: 'Prediction is a loop: output becomes input. That feedback loop is exactly what later lets us build chains of thought — and agents.',
       fa: 'prediction یک loop است: خروجی به ورودی تبدیل می‌شود. همین loop بازخورد است که بعداً به ما اجازه می‌دهد Train of thought — و agent‌ها — بسازیم.',

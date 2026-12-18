@@ -22,18 +22,18 @@ export const chWhatIsAI: Chapter = {
   },
   blocks: [
     { t: 'p', text: {
-      en: 'The word “AI” is used for at least three different things. Sorting them out once will make every later conversation about AI clearer.',
-      fa: 'واژه «هوش مصنوعی» دست‌کم برای سه چیز مختلف به کار می‌رود. یک بار آن‌ها را از هم تفکیک کنید تا همه گفت‌وگوهای بعدی‌تان روشن‌تر شود.',
+      en: 'People use the word “AI” for three different families of software — and only two of them are really AI. Sorting them out once will make every later conversation about AI clearer.',
+      fa: 'مردم واژه «هوش مصنوعی» را برای سه خانوادهٔ متفاوت از نرم‌افزار به کار می‌برند — و تنها دو تای آن‌ها واقعاً هوش مصنوعی‌اند. یک بار آن‌ها را از هم تفکیک کنید تا همه گفت‌وگوهای بعدی‌تان روشن‌تر شود.',
     } },
     { t: 'h', text: { en: '1. Deterministic systems', fa: '۱. سامانه‌های قطعی' } },
     { t: 'p', text: {
       en: 'A deterministic {{deterministic}} program follows fixed rules: the same input always gives the same output. A payroll script, a thermostat, a spreadsheet formula. These are engineering — accurate and repeatable, but they do not learn or adapt, and we normally do not call them AI.',
-      fa: 'یک برنامه {{deterministic}} از قواعد ثابت پیروی می‌کند: همان ورودی همیشه همان خروجی را می‌دهد. برنامه حقوق، ترموستات، فرمول صفحه‌گسترده. این‌ها مهندسی‌اند — دقیق و تکرارپذیر، اما چیزی نمی‌آموزند و سازگار نمی‌شوند و معمولاً به آن‌ها هوش مصنوعی نمی‌گوییم.',
+      fa: 'یک برنامه {{deterministic}} از قواعد ثابت پیروی می‌کند: همان ورودی همیشه همان خروجی را می‌دهد. برنامه حقوق، ترموستات، فرمول صفحه‌گسترده. این‌ها مهندسی‌اند — دقیق و تکرارپذیر، اما چیزی نمی‌آموزند و سازگار نمی‌شوند، و به همین دلیل معمولاً به آن‌ها هوش مصنوعی نمی‌گوییم.',
     } },
     { t: 'h', text: { en: '2. Scientific / computational AI', fa: '۲. هوش مصنوعی علمی / محاسباتی' } },
     { t: 'p', text: {
-      en: 'The scientific field called {{ai}} studies how machines can search, plan, recognize patterns, and make decisions — problems that historically required something we call intelligence. A route planner finding the fastest path, a chess engine, a scheduling system: this is {{scientific-ai}}. It is rigorous and decades old, and much of it has nothing to do with writing text.',
-      fa: 'حوزه علمی‌ای که {{ai}} نامیده می‌شود بررسی می‌کند که ماشین چگونه می‌تواند جست‌وجو کند، برنامه‌ریزی کند، الگو بشناسد و تصمیم بگیرد — مسائلی که در گذشته به چیزی نیاز داشتند که «هوش» می‌نامیم. مسیریابی که سریع‌ترین راه را پیدا می‌کند، موتور شطرنج، سامانه زمان‌بندی: این‌ها {{scientific-ai}} هستند. دقیق‌اند و ده‌ها سال سابقه دارند و بخش بزرگی از آن‌ها هیچ ربطی به نوشتن متن ندارد.',
+      en: 'The scientific field called {{ai}} studies how machines can search, plan, recognize patterns, learn from data, and make decisions — problems that historically required something we call intelligence. A route planner finding the fastest path, a chess engine, a spam filter, a recommender system: this is {{scientific-ai}}. It is rigorous and decades old, and most of it — including the predictive machine learning behind recommendations and fraud detection — has nothing to do with writing text.',
+      fa: 'حوزه علمی‌ای که {{ai}} نامیده می‌شود بررسی می‌کند که ماشین چگونه می‌تواند جست‌وجو کند، برنامه‌ریزی کند، الگو بشناسد، از داده بیاموزد و تصمیم بگیرد — مسائلی که در گذشته به چیزی نیاز داشتند که «هوش» می‌نامیم. مسیریابی که سریع‌ترین راه را پیدا می‌کند، موتور شطرنج، فیلتر هرزنامه، سامانهٔ توصیه‌گر: این‌ها {{scientific-ai}} هستند. دقیق‌اند و ده‌ها سال سابقه دارند، و بیشترشان — از جمله machine learning پیش‌بینانه پشت پیشنهادها و کشف تقلب — هیچ ربطی به نوشتن متن ندارد.',
     } },
     { t: 'h', text: { en: '3. Generative AI — what society calls “AI”', fa: '۳. Generative AI — آن‌چه جامعه «هوش مصنوعی» می‌نامد' } },
     { t: 'p', text: {
@@ -41,12 +41,12 @@ export const chWhatIsAI: Chapter = {
       fa: 'وقتی رسانه‌ها از «هوش مصنوعی» حرف می‌زنند، معمولاً منظورشان {{generative-ai}} است: سامانه‌هایی مانند {{llm}} که متن، تصویر یا کد جدیدی از الگوهای آموخته‌شده در دوره آموزش تولید می‌کنند. شبیه هوش به نظر می‌رسد، چون خروجی روان و تازه است — اما مکانیسم آن prediction است، نه درک (در فصل بعد دقیقاً می‌بینیم چگونه).',
     } },
     { t: 'note', text: {
-      en: 'A useful test: a deterministic system never surprises you (same input, same output); a generative system can produce something new every time — and can be wrong in new ways, too.',
-      fa: 'یک آزمون ساده: یک سامانه قطعی هرگز غافلگیرتان نمی‌کند (همان ورودی، همان خروجی)؛ یک سامانه Generative می‌تواند هر بار چیز تازه‌ای بسازد — و البته به شکل‌های تازه‌ای هم می‌تواند اشتباه کند.',
+      en: 'A useful test: a deterministic system follows fixed rules, so it always gives the same output for the same input. A generative system computes its output from learned probabilities — it can produce something new, and be wrong in new ways, too.',
+      fa: 'یک آزمون ساده: سامانه قطعی از قواعد ثابت پیروی می‌کند، پس برای یک ورودی همیشه همان خروجی را می‌دهد. سامانه Generative خروجی‌اش را از احتمال‌های آموخته‌شده محاسبه می‌کند — می‌تواند چیز تازه‌ای بسازد و به شکل‌های تازه‌ای هم اشتباه کند.',
     } },
     { t: 'key', text: {
-      en: 'The “AI” in the news is generative AI — one narrow slice of a much older, broader scientific field. Deterministic rules are the third family, and they quietly run most of the world’s software.',
-      fa: '«هوش مصنوعی» خبرها همان Generative AI است — بخشی باریک از یک حوزه علمی بسیار قدیمی‌تر و وسیع‌تر. قواعد قطعی خانواده سوم‌اند و در سکوت، بخش بزرگی از نرم‌افزارهای جهان را می‌چرخانند.',
+      en: 'The “AI” in the news is generative AI — one narrow slice of a much older, broader scientific field that also includes predictive machine learning and classical search. Deterministic rules are the third family, but they are not AI at all — just engineering that quietly runs most of the world’s software.',
+      fa: '«هوش مصنوعی» خبرها همان Generative AI است — بخشی باریک از یک حوزه علمی بسیار قدیمی‌تر و وسیع‌تر که machine learning پیش‌بینانه و جست‌وجوی کلاسیک را هم در بر می‌گیرد. قواعد قطعی خانواده سوم‌اند، اما اصلاً هوش مصنوعی نیستند — فقط مهندسی‌ای که در سکوت بخش بزرگی از نرم‌افزارهای جهان را می‌چرخاند.',
     } },
   ],
   check: {
@@ -56,19 +56,19 @@ export const chWhatIsAI: Chapter = {
     },
     options: {
       en: [
-        'Generative AI',
         'A deterministic system',
         'Scientific/computational AI only',
+        'Generative AI',
         'None — it is just a database lookup',
       ],
       fa: [
-        'Generative AI',
         'یک سامانه قطعی',
         'فقط هوش مصنوعی علمی/محاسباتی',
+        'Generative AI',
         'هیچ‌کدام — فقط جست‌وجو در یک database است',
       ],
     },
-    answer: 0,
+    answer: 2,
     explain: {
       en: 'It creates a novel output from learned patterns — that is generative AI. A deterministic system would always produce the same poem for the same request.',
       fa: 'خروجی نو و جدیدی از الگوهای آموخته‌شده می‌سازد — این یعنی Generative AI. یک سامانه قطعی برای همان درخواست همیشه همان شعر را تحویل می‌داد.',
