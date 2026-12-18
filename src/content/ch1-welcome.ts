@@ -89,4 +89,29 @@ export const chWelcome: Chapter = {
       fa: 'Agent loop قلب این دوره است. سه مورد دیگر به مسیرهای ریاضی، زیرساخت و تمرین عملی تعلق دارند — دوره‌های بعدی.',
     },
   },
+  scenario: {
+    q: {
+      en: 'A classmate asks what you will be able to do at the end of this two-hour introduction. Which promise fits the course?',
+      fa: 'هم‌کلاسی‌تان می‌پرسد در پایان این معرفی دو ساعته چه کاری از شما برمی‌آید. کدام وعده با این دوره جور است؟',
+    },
+    options: {
+      en: [
+        'Derive the mathematics of transformer models',
+        'Build, deploy, and fine-tune an autonomous agent',
+        'Explain in one sentence each what a language model does, what simulated thinking is, and what makes a system an agent',
+        'Work out the power and cooling needs of a datacenter running AI models',
+      ],
+      fa: [
+        'ریاضیات مدل‌های transformer را استخراج کنید',
+        'یک agent خودمختار را بسازید، مستقر کنید و fine-tune کنید',
+        'هر کدام را در یک جمله توضیح دهید: Language Model چه می‌کند، simulated thinking چیست، و چه چیزی یک سامانه را agent می‌کند',
+        'نیاز برق و خنک‌سازی یک datacenter اجراکننده model‌های هوش مصنوعی را تعیین کنید',
+      ],
+    },
+    answer: 2,
+    explain: {
+      en: 'The goal stated at the start is one-sentence explanations of those three ideas — no code, no equations, no infrastructure.',
+      fa: 'هدف اعلام‌شده در آغاز، توضیح یک‌جمله‌ای همین سه ایده است — بدون کد، بدون معادله، بدون زیرساخت.',
+    },
+  },
 }

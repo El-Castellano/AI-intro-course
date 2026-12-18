@@ -73,6 +73,25 @@ export const ui = {
   fallback3d: { en: 'Static view (3D animation reduced for this device)', fa: 'نمای ثابت (انیمیشن سه‌بعدی برای این دستگاه کاهش یافته)' },
   reducedMotion: { en: 'Reduced motion is on — animations show step-by-step instead.', fa: 'حالت کاهش حرکت روشن است — انیمیشن‌ها گام‌به‌گام نمایش داده می‌شوند.' },
 
+  scenarioTitle: { en: 'Apply it — scenario', fa: 'به‌کار ببندید — سناریو' },
+  exitReveal: { en: 'Reveal model answer', fa: 'نمایش پاسخ نمونه' },
+  exitHide: { en: 'Hide model answer', fa: 'پنهان‌کردن پاسخ نمونه' },
+
+  examples: {
+    title: { en: 'Quick classify: which kind is it?', fa: 'دسته‌بندی سریع: کدام نوع است؟' },
+    caption: {
+      en: 'Pick a category for each everyday system. Wrong picks turn red — keep going until every card is classified.',
+      fa: 'برای هر سامانهٔ روزمره یک دسته انتخاب کنید. انتخاب نادرست قرمز می‌شود — ادامه دهید تا همهٔ کارت‌ها دسته‌بندی شوند.',
+    },
+    deterministic: { en: 'Deterministic', fa: 'قطعی' },
+    scientific: { en: 'Scientific / computational AI', fa: 'هوش مصنوعی علمی / محاسباتی' },
+    generative: { en: 'Generative AI', fa: 'Generative AI' },
+    wrong: { en: 'Not this one — try another category.', fa: 'این یکی نیست — دستهٔ دیگری را امتحان کنید.' },
+    reset: { en: 'Reset', fa: 'بازنشانی' },
+    progress: { en: 'Classified', fa: 'دسته‌بندی‌شده' },
+    solvedLabel: { en: 'Classified correctly', fa: 'درست دسته‌بندی شد' },
+  },
+
   anim: {
     aTitle: { en: 'Next-token roulette', fa: 'Next-token roulette' },
     aCaption: {

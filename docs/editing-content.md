@@ -11,12 +11,19 @@ to change words.
    Change **both** languages in the same object.
 3. Blocks are typed: `p` (paragraph), `h` (subheading), `ul` (list), `key`
    (Key idea callout), `analogy` (must stay clearly marked as an analogy),
-   `note` (caution/note).
+   `note` (caution/note), `table` (first cell of each row is the row header).
 
 ```ts
 { t: 'p', text: { en: 'English sentence.', fa: 'جمله فارسی.' } },
 { t: 'key', text: { en: '...', fa: '...' } },
+{ t: 'table',
+  head: [{ en: 'Mode', fa: 'حالت' }, { en: 'What is added', fa: 'چه چیزی اضافه می‌شود' }],
+  rows: [[{ en: 'Reactive agent', fa: 'agent واکنشی' }, { en: '...', fa: '...' }]],
+},
 ```
+
+Tables keep the same number of rows and cells (and the same order) in both
+languages; cells may contain `{{glossary-id}}` links.
 
 ## Farsi conventions (course standard)
 
@@ -42,13 +49,26 @@ text: 'An {{agent}} observes its {{environment}}.'
 Ids must exist in `src/content/glossary.ts`. To add a term, append an entry there
 (`term` + `def`, both languages).
 
-## Quiz / misconceptions
+## Quiz / misconceptions / scenario
 
 - Each chapter's `check` is one question: `q`, `options` (4, same order in both
-  languages!), `answer` (index), `explain`.
+  languages!), `answer` (index), `explain`. **Vary `answer` across questions** —
+  do not keep the correct option at the same index.
+- Each chapter also has an optional `scenario`: an applied question with the
+  same shape. The chapter check is marked complete when both the `check` and the
+  `scenario` are solved. It renders under “Apply it — scenario”.
 - Final quiz: `src/content/assessments.ts` → `finalQuiz` (8 questions, `id` for
   retry bookkeeping). Misconception flip cards live in the same file →
-  `misconceptions`.
+  `misconceptions` (currently 6 cards).
+- Quick-classify strip: `src/content/examples.ts` (items + category + why).
+- Exit ticket: `src/content/exitTicket.ts` (three prompts + model answers).
+- Interface labels for all of the above live in `src/i18n/ui.ts`
+  (`scenarioTitle`, `examples.*`, `exitReveal`, `exitHide`).
+
+## Instructor-facing material
+
+`docs/instructor-notes.md` holds the 2-hour classroom run sheet (timings, live
+demos, discussion prompts). Update it when chapter minutes change.
 
 ## Adding or reordering chapters
 

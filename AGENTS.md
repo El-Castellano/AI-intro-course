@@ -27,14 +27,19 @@ machine (npm blocks esbuild's postinstall by default).
   **Array order in `src/content/index.ts` is navigation order.**
 - `src/content/glossary.ts` — terms; link from text with `{{term-id}}` markup.
 - `src/content/assessments.ts` — misconception cards + 8-question final quiz.
+- `src/content/examples.ts` — classify strip on the “What is AI?” chapter.
+- `src/content/exitTicket.ts` — three finish-the-sentence prompts on the recap chapter.
 - `src/i18n/ui.ts` — every UI string and animation label (both languages).
 - `src/animations/data.ts` — bilingual data inside animations (timeline eras, etc.).
-- Guide: `docs/editing-content.md`.
+- Guides: `docs/editing-content.md`, `docs/instructor-notes.md` (2-hour run sheet).
 
 ## Conventions that differ from defaults (easy to get wrong)
 
 - **Every string must exist in both `en` and `fa`.** Option arrays must stay the
-  same length/order in both languages (index = answer key).
+  same length/order in both languages (index = answer key) — for `check`,
+  `scenario`, and the final quiz. Vary the correct answer index across questions.
+- Block types: `p`, `h`, `ul`, `key`, `analogy`, `note`, `table` (cells as `Bi`,
+  same rows/cells in both languages; first cell = row header).
 - Farsi: formal-educational tone, **Persian numerals in prose** (۰۱۲۳); diagram
   internals keep Latin digits. **Specialized terms stay in English inside Farsi text**
   (Language Model, model, token, chunk, prompt, context, chatbot, agent, environment,
@@ -42,8 +47,10 @@ machine (npm blocks esbuild's postinstall by default).
   `هوش مصنوعی` (AI) and everyday words stay Farsi. Attach suffixes with ZWNJ (`agent‌ها`).
 - Diagram frames are forced `direction: ltr` (`.viz-frame`); Persian text inside
   uses `unicode-bidi: plaintext`. Do not "fix" this by flipping diagrams per locale.
-- Chapter template is fixed: objectives → blocks → animation(s) → final quiz (recap
-  chapter only) → check question → prev/next nav. Each chapter declares its
+- Chapter template is fixed: objectives → blocks → animation(s) → recap-only final
+  quiz (before the check) → check question + applied `scenario` (both must be
+  solved to mark the chapter) → recap-only exit ticket → prev/next nav; Ch. 2
+  also renders the classify strip after its animations. Each chapter declares its
   explainers in `meta.animations`; registration happens in
   `src/animations/Renderer.tsx`.
 - 3D components (Three.js) must check `useLowPower3D()` and ship a static 2D

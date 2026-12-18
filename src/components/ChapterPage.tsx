@@ -7,6 +7,8 @@ import { useProgress } from '../state/ProgressContext'
 import { BlockView } from './BlockView'
 import { QuizCheck } from './QuizCheck'
 import { FinalQuiz } from './FinalQuiz'
+import { ExampleStrip } from './ExampleStrip'
+import { ExitTicket } from './ExitTicket'
 import { AnimationRenderer } from '../animations/Renderer'
 
 /** Standard chapter template: objectives → content → explainers → quiz → nav. */
@@ -49,9 +51,13 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
         <AnimationRenderer key={a} id={a} />
       ))}
 
+      {meta.id === 'what-is-ai' && <ExampleStrip />}
+
       {meta.id === 'recap' && <FinalQuiz />}
 
-      <QuizCheck question={chapter.check} chapterId={meta.id} />
+      <QuizCheck question={chapter.check} scenario={chapter.scenario} chapterId={meta.id} />
+
+      {meta.id === 'recap' && <ExitTicket />}
 
       <nav className="chapter-nav" aria-label={t(ui.chapters)}>
         {prev ? (

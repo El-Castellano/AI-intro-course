@@ -25,27 +25,27 @@ export const misconceptions: Misconception[] = [
     },
   },
   {
-    id: 'agents-chatbots',
-    myth: { en: '“Agents are just chatbots.”', fa: '«Agent‌ها همان chatbot‌ها هستند.»' },
+    id: 'understands',
+    myth: { en: '“It understands what it says.”', fa: '«معنای آنچه می‌گوید را می‌فهمد.»' },
     truth: {
-      en: 'A plain chatbot is a model plus a conversation: it answers. An agent adds a loop and an environment: it observes, acts, and produces something beyond the reply. (Modern assistants blur the line by calling tools — see the follow-on courses.)',
-      fa: 'یک chatbot ساده یعنی model به‌همراه یک گفت‌وگو: پاسخ می‌دهد. agent یک loop و یک environment اضافه می‌کند: مشاهده می‌کند، اقدام می‌کند و چیزی فراتر از پاسخ تولید می‌کند. (دستیارهای امروزی با صدا زدن tools این مرز را محو می‌کنند — دوره‌های بعدی را ببینید.)',
+      en: 'It predicts likely next chunks from patterns in text. The output can be useful and accurate — but no one checks the sense as it is generated, which is why it can be fluent and wrong at the same time.',
+      fa: 'model chunk بعدی محتمل را از الگوهای متن prediction می‌کند. خروجی می‌تواند سودمند و درست باشد — اما هنگام تولید، کسی معنا را بررسی نمی‌کند؛ به همین دلیل می‌تواند هم روان باشد و هم نادرست.',
     },
   },
   {
-    id: 'human-mind',
-    myth: { en: '“It thinks exactly like a human.”', fa: '«دقیقاً مثل انسان فکر می‌کند.»' },
+    id: 'longer-prompt',
+    myth: { en: '“An agent is just a chatbot with a longer prompt.”', fa: '«agent فقط یک chatbot با prompt بلندتر است.»' },
     truth: {
-      en: 'Simulated thinking is generated text fed back as input — useful chains of reasoning without feelings, awareness, or a mind.',
-      fa: 'Simulated thinking متنی تولیدشده است که به‌عنوان ورودی بازمی‌گردد — زنجیره‌های استدلال سودمند، بی‌احساس، بی‌آگاهی و بی‌ذهن.',
+      en: 'A longer prompt changes what the model conditions on; it adds no environment, no actions, and no loop. An agent needs a loop in an environment where its actions have effects — a different setup, not a longer message.',
+      fa: 'prompt بلندتر فقط context را عوض می‌کند؛ نه environment‌ای اضافه می‌کند، نه اقدام‌ها، نه loop. agent به loop در یک environment نیاز دارد که اقدام‌هایش در آنجا اثر بگذارند — ساختاری متفاوت، نه پیامی بلندتر.',
     },
   },
   {
-    id: 'genai-is-all',
-    myth: { en: '“Generative AI is all of AI.”', fa: '«Generative AI همه هوش مصنوعی است.»' },
+    id: 'bigger-is-better',
+    myth: { en: '“A bigger model can’t be wrong.”', fa: '«model بزرگ‌تر نمی‌تواند اشتباه کند.»' },
     truth: {
-      en: 'Generative AI is one family. The scientific field also includes search, planning, optimization — and most software is still deterministic rules.',
-      fa: 'Generative AI فقط یک خانواده است. حوزه علمی جست‌وجو، برنامه‌ریزی و بهینه‌سازی را هم در بر می‌گیرد — و بیشتر نرم‌افزارها هنوز قواعد قطعی‌اند.',
+      en: 'Size improves fluency and range, not a guarantee of truth. Every model predicts plausible continuations and can hallucinate; checking still matters.',
+      fa: 'اندازه، روانی و گستره را بهتر می‌کند، نه تضمین درستی را. هر model ادامه‌های محتمل را prediction می‌کند و می‌تواند hallucination داشته باشد؛ بررسی همچنان مهم است.',
     },
   },
   {

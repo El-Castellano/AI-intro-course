@@ -1215,3 +1215,190 @@ a.btn {
 .viz-controls input[type='range'] {
   accent-color: var(--accent);
 }
+
+/* ============ Content tables ============ */
+.table-wrap {
+  overflow-x: auto;
+  margin: 14px 0 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.content-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  line-height: 1.65;
+  min-width: 520px;
+}
+
+.content-table th,
+.content-table td {
+  text-align: start;
+  vertical-align: top;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.content-table thead th {
+  background: var(--surface-2);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
+.content-table tbody th {
+  font-weight: 600;
+  color: var(--text);
+  width: 24%;
+}
+
+.content-table tbody tr:last-child th,
+.content-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* ============ Check: scenario follow-up ============ */
+.check-sub {
+  margin: 22px 0 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+}
+
+.check-block + .check-block .check-q {
+  margin-top: 0;
+}
+
+.check-complete {
+  margin-top: 14px;
+}
+
+/* ============ Example strip (classify) ============ */
+.examples {
+  margin: 22px 0;
+}
+
+.examples-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.examples-head h3 {
+  margin: 0;
+}
+
+.ex-progress {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ex-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: grid;
+  gap: 10px;
+}
+
+.ex-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: var(--surface-2);
+}
+
+.ex-item.is-solved {
+  border-color: var(--success);
+  background: var(--success-soft);
+}
+
+.ex-label {
+  font-weight: 600;
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.ex-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ex-cat {
+  font: inherit;
+  font-size: 13.5px;
+  padding: 6px 12px;
+  border-radius: 99px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  min-height: 32px;
+}
+
+.ex-cat:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.ex-cat:disabled {
+  cursor: default;
+}
+
+.ex-cat.is-wrong {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.ex-cat.is-correct {
+  border-color: var(--success);
+  background: var(--success);
+  color: #fff;
+  font-weight: 600;
+}
+
+.ex-why {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+
+.ex-try {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  color: var(--danger);
+}
+
+/* ============ Exit ticket ============ */
+.exit-list {
+  margin: 10px 0 0;
+  padding-inline-start: 22px;
+}
+
+.exit-list li {
+  margin-bottom: 16px;
+}
+
+.exit-prompt {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.exit-answer {
+  margin: 8px 0 0;
+  padding: 10px 12px;
+  border-inline-start: 3px solid var(--accent);
+  background: var(--surface-2);
+  border-radius: 6px;
+  font-size: 15px;
+}

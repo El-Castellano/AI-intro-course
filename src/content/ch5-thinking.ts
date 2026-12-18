@@ -78,4 +78,29 @@ export const chThinking: Chapter = {
       fa: 'این «تفکر» متن است: هر گام تولید می‌شود، نوشته می‌شود و بازخورد داده می‌شود. نامیدنش simulated ما را صادق نگه می‌دارد: شبیه استدلال رفتار می‌کند، بی‌آنکه ذهنی باشد.',
     },
   },
+  scenario: {
+    q: {
+      en: 'A model is asked “What is 17 × 24? Think step by step.” It writes “17 × 20 = 340”, then “17 × 4 = 68”, then “total = 408”. What produced the final answer?',
+      fa: 'از یک model پرسیده می‌شود «۱۷ × ۲۴ چند است؟ گام‌به‌گام فکر کن.» می‌نویسد «۱۷ × ۲۰ = ۳۴۰»، سپس «۱۷ × ۴ = ۶۸»، سپس «مجموع = ۴۰۸». چه چیزی پاسخ نهایی را ساخت؟',
+    },
+    options: {
+      en: [
+        'A hidden calculator looked up 408',
+        'A human verified each line',
+        'It knew 408 in advance from a fact table',
+        'Each written step was fed back as input, so the next step was predicted from the previous ones',
+      ],
+      fa: [
+        'یک ماشین‌حساب پنهان ۴۰۸ را جست‌وجو کرد',
+        'انسانی هر سطر را بررسی کرد',
+        'از قبل ۴۰۸ را از جدول واقعیت‌ها می‌دانست',
+        'هر گام نوشته‌شده به‌عنوان ورودی بازخورد داده شد، پس گام بعدی از گام‌های پیشین پیش‌بینی شد',
+      ],
+    },
+    answer: 3,
+    explain: {
+      en: 'The model reads its own writing: each result becomes part of the context for the next line. That is simulated thinking — text chained step by step, not a calculator or a mind.',
+      fa: 'model نوشتهٔ خودش را می‌خواند: هر نتیجه بخشی از context سطر بعد می‌شود. این همان simulated thinking است — متنی که گام‌به‌گام زنجیر می‌شود، نه ماشین‌حساب و نه ذهن.',
+    },
+  },
 }

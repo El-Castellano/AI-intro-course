@@ -51,6 +51,10 @@ export const chHistory: Chapter = {
         'Generative AI — شما به زبان طبیعی دستور می‌دهید؛ ماشین بخشِ زبانِ ماشین را می‌نویسد.',
       ],
     } },
+    { t: 'note', text: {
+      en: 'The other line, in one breath: perceptron (1958) → backpropagation (1980s) → statistical machine translation (1990s) → deep learning on GPUs → transformers (2017) → large language models and Generative AI. That is the lineage language models actually come from — statistics and machine learning, not programming languages.',
+      fa: 'خط دیگر، در یک نفس: perceptron (۱۹۵۸) ← backpropagation (دههٔ ۱۹۸۰) ← statistical machine translation (دههٔ ۱۹۹۰) ← deep learning روی GPU‌ها ← transformer‌ها (۲۰۱۷) ← Language Model‌های بزرگ و Generative AI. این همان تبار واقعی Language Model‌ها است — آمار و machine learning، نه زبان‌های برنامه‌نویسی.',
+    } },
     { t: 'analogy', text: {
       en: 'Analogy: each language is a thinner wall between intent and machine. Early on the wall was thick and only translators could pass through; today you can nearly speak straight through it — and the machine fills the gaps itself.',
       fa: 'تشبیه: هر زبان، دیواری نازک‌تر میان نیت و ماشین است. در آغاز دیوار کلفت بود و فقط مترجم‌ها از آن رد می‌شدند؛ امروز تقریباً می‌توانید مستقیم از آن حرف بزنید — و ماشین خودش شکاف‌ها را پر می‌کند.',
@@ -87,6 +91,31 @@ export const chHistory: Chapter = {
     explain: {
       en: 'The through-line is accessibility of instruction plus machine autonomy. Python pushed both — which is why it sits right before the generative-AI step on our timeline.',
       fa: 'محور اصلی، در دسترس شدن دستور دادن به‌همراه استقلال بیشتر ماشین است. Python هر دو را جلو برد — به همین دلیل در خط زمانی ما درست پیش از گام Generative AI می‌نشیند.',
+    },
+  },
+  scenario: {
+    q: {
+      en: 'A team moves a control script from Assembly to Python. Which change should they expect?',
+      fa: 'تیمی یک کنترل‌اسکریپت را از Assembly به Python منتقل می‌کند. کدام تغییر را باید انتظار داشته باشد؟',
+    },
+    options: {
+      en: [
+        'The code no longer contains any instructions',
+        'Programs now run without any hardware',
+        'More people can express intent in near-plain language, while the machine handles more detail itself',
+        'The code becomes harder to read, in exchange for more control — as with C++',
+      ],
+      fa: [
+        'کد دیگر هیچ دستوری ندارد',
+        'برنامه‌ها اکنون بدون هیچ سخت‌افزاری اجرا می‌شوند',
+        'افراد بیشتری می‌توانند نیت را نزدیک به زبان روزمره بیان کنند، در حالی که ماشین خودش جزئیات بیشتری را بر عهده می‌گیرد',
+        'کد ناخواناتر می‌شود، به‌ازای کنترل بیشتر — مثل C++',
+      ],
+    },
+    answer: 2,
+    explain: {
+      en: 'On the timeline, Python’s step is exactly that: instruction gets closer to plain language and the machine absorbs more detail. The “harder to read for more control” trade belongs to C++.',
+      fa: 'در خط زمانی، گام Python دقیقاً همین است: دستور دادن به زبان روزمره نزدیک‌تر می‌شود و ماشین جزئیات بیشتری را جذب می‌کند. معاملهٔ «ناخواناتر به‌ازای کنترل بیشتر» مربوط به C++ است.',
     },
   },
 }

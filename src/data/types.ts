@@ -25,6 +25,7 @@ export type Block =
   | { t: 'key'; text: Bi }
   | { t: 'analogy'; text: Bi }
   | { t: 'note'; text: Bi }
+  | { t: 'table'; head: Bi[]; rows: Bi[][] } // rows are aligned: same length, same order in both languages
 
 export interface Question {
   q: Bi
@@ -58,6 +59,8 @@ export interface Chapter {
   objectives: BiList
   blocks: Block[]
   check: Question
+  /** Optional applied follow-up question; the chapter check passes when both are solved. */
+  scenario?: Question
 }
 
 export interface GlossaryEntry {

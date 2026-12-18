@@ -44,6 +44,37 @@ export function BlockView({ blocks }: { blocks: Block[] }) {
                 {renderWithGlossary(t(b.text))}
               </aside>
             )
+          case 'table':
+            return (
+              <div className="table-wrap" key={i}>
+                <table className="content-table">
+                  <thead>
+                    <tr>
+                      {b.head.map((cell, j) => (
+                        <th key={j} scope="col">
+                          {renderWithGlossary(t(cell))}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {b.rows.map((row, r) => (
+                      <tr key={r}>
+                        {row.map((cell, c) =>
+                          c === 0 ? (
+                            <th key={c} scope="row">
+                              {renderWithGlossary(t(cell))}
+                            </th>
+                          ) : (
+                            <td key={c}>{renderWithGlossary(t(cell))}</td>
+                          ),
+                        )}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )
         }
       })}
     </>

@@ -57,6 +57,10 @@ export const chLanguage: Chapter = {
       en: 'At every step, a language model predicts a plausible next chunk from the context — then lives with that choice as input to the next step. It predicts; it does not look answers up.',
       fa: 'Language Model در هر گام یک chunk بعدی محتمل را از دل context پیش‌بینی می‌کند — و همان انتخاب را به‌عنوان ورودی گام بعد می‌پذیرد. پیش‌بینی می‌کند؛ پاسخ را جست‌وجو نمی‌کند.',
     } },
+    { t: 'note', text: {
+      en: 'Context is instructions. Everything you send — system instructions, examples, earlier turns, and later the results of actions — enters the model as context and shifts what it predicts next. The follow-on Agentic AI course builds on this: its Markdown standard is a way of writing instructions as a file that sits in the context from the start.',
+      fa: 'context همان دستورها است. هر آنچه می‌فرستید — دستورهای سیستمی، نمونه‌ها، نوبت‌های پیشین و در ادامه نتیجهٔ اقدام‌ها — به‌عنوان context وارد model می‌شود و پیش‌بینی گام بعد را جابه‌جا می‌کند. دورهٔ بعدی Agentic AI روی همین بنا می‌شود: استاندارد Markdown آن روشی برای نوشتن دستورها به‌صورت یک پرونده است که از ابتدا در context قرار می‌گیرد.',
+    } },
   ],
   check: {
     q: {
@@ -81,6 +85,31 @@ export const chLanguage: Chapter = {
     explain: {
       en: 'Prediction is a loop: output becomes input. That feedback loop is exactly what later lets us build chains of thought — and agents.',
       fa: 'prediction یک loop است: خروجی به ورودی تبدیل می‌شود. همین loop بازخورد است که بعداً به ما اجازه می‌دهد Train of thought — و agent‌ها — بسازیم.',
+    },
+  },
+  scenario: {
+    q: {
+      en: 'You type “The hangar door is” and the model completes “open”. A moment later, with the same prompt, it completes “locked”. What best explains the difference?',
+      fa: 'می‌نویسید «The hangar door is» و model آن را با «open» کامل می‌کند. لحظه‌ای بعد، با همان prompt، «locked» را کامل می‌کند. کدام توضیح بهتر این تفاوت را می‌دهد؟',
+    },
+    options: {
+      en: [
+        'It searched a second database the second time',
+        'It picks among plausible next chunks, and not always the top one — so one prompt can give different answers',
+        'It learned from your surprise and changed its weights',
+        'It broke down — a model must always repeat the exact same sentence',
+      ],
+      fa: [
+        'بار دوم در یک database دیگر جست‌وجو کرد',
+        'در میان chunk‌های بعدی محتمل انتخاب می‌کند، نه همیشه بالاترین را — پس یک prompt می‌تواند پاسخ‌های متفاوت بدهد',
+        'از تعجب شما یاد گرفت و وزن‌هایش را عوض کرد',
+        'خراب شده — model باید همیشه دقیقاً همان جمله را تکرار کند',
+      ],
+    },
+    answer: 1,
+    explain: {
+      en: 'Prediction is a choice among likely next chunks. “open” and “locked” can both be plausible after “door is”, so the pick can vary between runs.',
+      fa: 'prediction انتخاب میان chunk‌های بعدی محتمل است. «open» و «locked» هر دو پس از «door is» محتمل‌اند، پس انتخاب می‌تواند از اجرایی به اجرای دیگر فرق کند.',
     },
   },
 }

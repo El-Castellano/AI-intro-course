@@ -35,17 +35,25 @@ src/
     index.ts         chapter order + exports (navigation order = source of truth)
     glossary.ts      glossary terms (referenced from text via {{term-id}})
     assessments.ts   6 misconception cards + 8-question final quiz
+    examples.ts      6-item classify strip on the "What is AI?" chapter
+    exitTicket.ts    three finish-the-sentence prompts on the recap chapter
   animations/      ← the 10 interactive explainers (2D + 3D) and their shared data.ts
-  components/      chapter template, quizzes, glossary tooltips, viz frame
+  components/      chapter template, quizzes (+ scenario), classify strip, exit ticket, glossary tooltips
   pages/           glossary + progress pages
   i18n/            language + theme context, UI string dictionary (ui.ts)
   state/           localStorage progress store
 docs/
   editing-content.md   ← how to edit/add/translate content
+  instructor-notes.md  ← 2-hour classroom run sheet, live demos, discussion prompts
 ```
 
 Every chapter follows one template: objectives → content blocks → interactive
-explainer(s) → Key idea callout → check-your-understanding question.
+explainer(s) → Key idea callout → check-your-understanding question + applied
+scenario. The recap chapter adds misconception cards, the final quiz and an exit
+ticket; the “What is AI?” chapter adds the quick-classify strip.
+
+The **2-hour** figure is classroom teaching time (instructor-led); see
+[docs/instructor-notes.md](docs/instructor-notes.md) for the run sheet.
 
 ## Editing content
 

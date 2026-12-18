@@ -31,6 +31,14 @@ export const glossary: GlossaryEntry[] = [
     },
   },
   {
+    id: 'predictive-ai',
+    term: { en: 'Predictive AI (machine learning)', fa: 'هوش مصنوعی پیش‌بینانه (machine learning)' },
+    def: {
+      en: 'Systems that learn from examples to output a label, a score, or a ranking — a spam filter, a recommender, a fraud detector. Part of scientific/computational AI, not generative AI.',
+      fa: 'سامانه‌هایی که از نمونه‌ها می‌آموزند تا برچسب، امتیاز یا رتبه‌بندی تولید کنند — فیلتر هرزنامه، سامانه توصیه‌گر، کشف تقلب. بخشی از هوش مصنوعی علمی/محاسباتی، نه Generative AI.',
+    },
+  },
+  {
     id: 'generative-ai',
     term: { en: 'Generative AI', fa: 'Generative AI' },
     def: {
@@ -98,8 +106,8 @@ export const glossary: GlossaryEntry[] = [
     id: 'agent',
     term: { en: 'Agent', fa: 'Agent' },
     def: {
-      en: 'A model plus simulated thinking, acting in an environment through a loop of observe → think → act, making decisions that change things.',
-      fa: 'یک model به‌همراه simulated thinking که در environment‌ای از طریق loopِ مشاهده ← تفکر ← اقدام عمل می‌کند و تصمیم‌هایی می‌گیرد که چیزها را تغییر می‌دهند.',
+      en: 'A model placed in an environment where it makes decisions and takes actions in a loop — with simulated thinking as the optional planning layer.',
+      fa: 'model‌ی که در یک environment قرار گرفته و در یک loop تصمیم می‌گیرد و اقدام می‌کند — و simulated thinking لایهٔ برنامه‌ریزی اختیاری آن است.',
     },
   },
   {
@@ -130,8 +138,8 @@ export const glossary: GlossaryEntry[] = [
     id: 'chatbot',
     term: { en: 'Chatbot', fa: 'Chatbot' },
     def: {
-      en: 'A model plus a conversation. It answers; it does not act in an environment — which is why it is not yet an agent.',
-      fa: 'model به‌علاوهٔ گفت‌وگو. پاسخ می‌دهد؛ در environment اقدام نمی‌کند — به همین دلیل هنوز agent نیست.',
+      en: 'A model plus a conversation: it answers. An agent adds a loop and an environment, so its actions produce changes beyond the reply.',
+      fa: 'model به‌علاوهٔ گفت‌وگو: پاسخ می‌دهد. agent یک loop و یک environment اضافه می‌کند، پس اقدام‌هایش تغییراتی فراتر از پاسخ تولید می‌کنند.',
     },
   },
   {
@@ -140,6 +148,14 @@ export const glossary: GlossaryEntry[] = [
     def: {
       en: 'When a model produces fluent but false content, because it predicts plausible text rather than checking facts.',
       fa: 'وقتی model متنی روان اما نادرست می‌سازد، چون متن محتمل را پیش‌بینی می‌کند نه اینکه واقعیت‌ها را بررسی کند.',
+    },
+  },
+  {
+    id: 'tool',
+    term: { en: 'Tool (tool call)', fa: 'Tool (tool call)' },
+    def: {
+      en: 'A named action an agent can invoke — move a camera, run a test, search a file. Its structured result comes back as the next observation. Covered deeper in AI Interfacing with Things.',
+      fa: 'اقدامی نام‌دار که agent می‌تواند صدا بزند — جابه‌جایی دوربین، اجرای آزمون، جست‌وجو در پرونده‌ای. نتیجهٔ ساخت‌یافته‌اش به‌عنوان مشاهدهٔ بعدی بازمی‌گردد. در دوره AI Interfacing with Things عمیق‌تر بررسی می‌شود.',
     },
   },
   {

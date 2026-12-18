@@ -5,39 +5,37 @@ import { ui } from '../i18n/ui'
 import { useProgress } from '../state/ProgressContext'
 import { renderWithGlossary } from './GlossaryTerm'
 
-/**
- * Check-your-understanding question at the end of each chapter.
- * Wrong answers can be retried (heavy assessment mode); passing records progress.
- */
-export function QuizCheck({ question, chapterId }: { question: Question; chapterId: string }) {
-  const { t, tList } = useLang()
-  const { markCheck, checks } = useProgress()
-  const passed = checks.includes(chapterId)
-  const [picked, setPicked] = useState<number | null>(null)
-  const [wrongPicks, setWrongPicks] = useState<number[]>([])
+interface QuestionBlockProps {
+  question: Question
+  label: string
+  showLabel: boolean
+  done: boolean
+  picked: number | null
+  wrongPicks: number[]
+  onChoose: (i: number) => void
+}
 
-  const isCorrect = picked === question.answer
+/** One multiple-choice question with retry until correct. */
+function QuestionBlock({
+  question,
+  label,
+  showLabel,
+  done,
+  picked,
+  wrongPicks,
+  onChoose,
+}: QuestionBlockProps) {
+  const { t, tList } = useLang()
   const options = tList(question.options)
 
-  function choose(i: number) {
-    if (passed || isCorrect) return
-    setPicked(i)
-    if (i === question.answer) {
-      markCheck(chapterId)
-    } else if (!wrongPicks.includes(i)) {
-      setWrongPicks((w) => [...w, i])
-    }
-  }
-
   return (
-    <section className="check" aria-labelledby={`check-${chapterId}`}>
-      <h2 id={`check-${chapterId}`}>{t(ui.checkTitle)}</h2>
+    <div className="check-block">
+      {showLabel && <h3 className="check-sub">{label}</h3>}
       <p className="check-q">{renderWithGlossary(t(question.q))}</p>
-      <div className="options" role="group" aria-label={t(ui.checkTitle)}>
+      <div className="options" role="group" aria-label={label}>
         {options.map((opt, i) => {
-          const revealed = passed || isCorrect
           const cls =
-            revealed && i === question.answer
+            done && i === question.answer
               ? 'opt is-correct'
               : wrongPicks.includes(i)
                 ? 'opt is-wrong'
@@ -47,8 +45,8 @@ export function QuizCheck({ question, chapterId }: { question: Question; chapter
               key={i}
               type="button"
               className={cls}
-              onClick={() => choose(i)}
-              disabled={revealed || wrongPicks.includes(i)}
+              onClick={() => onChoose(i)}
+              disabled={done || wrongPicks.includes(i)}
               aria-pressed={picked === i}
             >
               {opt}
@@ -57,18 +55,86 @@ export function QuizCheck({ question, chapterId }: { question: Question; chapter
         })}
       </div>
       <div aria-live="polite">
-        {isCorrect && (
+        {done && (
           <div className="feedback ok">
-            {t(ui.correct)} {renderWithGlossary(t(question.explain))}
+            {picked === question.answer ? `${t(ui.correct)} ` : ''}
+            {renderWithGlossary(t(question.explain))}
           </div>
         )}
-        {!isCorrect && picked !== null && (
-          <div className="feedback no">{t(ui.tryAgain)}</div>
-        )}
-        {passed && picked === null && (
-          <div className="feedback ok">{t(ui.chapterDone)}</div>
-        )}
+        {!done && picked !== null && <div className="feedback no">{t(ui.tryAgain)}</div>}
       </div>
+    </div>
+  )
+}
+
+interface QuizCheckProps {
+  question: Question
+  /** Optional applied follow-up question. The chapter check passes when both are solved. */
+  scenario?: Question
+  chapterId: string
+}
+
+/**
+ * Check-your-understanding questions at the end of each chapter:
+ * the concept check plus (on every chapter) an applied scenario.
+ * Wrong answers can be retried (heavy assessment mode); passing records progress.
+ */
+export function QuizCheck({ question, scenario, chapterId }: QuizCheckProps) {
+  const { t } = useLang()
+  const { markCheck, checks } = useProgress()
+  const passed = checks.includes(chapterId)
+  const [picked, setPicked] = useState<number | null>(null)
+  const [wrongPicks, setWrongPicks] = useState<number[]>([])
+  const [pickedS, setPickedS] = useState<number | null>(null)
+  const [wrongS, setWrongS] = useState<number[]>([])
+
+  const mainDone = passed || picked === question.answer
+  const scenarioDone = !scenario || passed || pickedS === scenario.answer
+
+  function choose(i: number) {
+    if (mainDone) return
+    setPicked(i)
+    if (i === question.answer) {
+      if (scenarioDone) markCheck(chapterId)
+    } else if (!wrongPicks.includes(i)) {
+      setWrongPicks((w) => [...w, i])
+    }
+  }
+
+  function chooseScenario(i: number) {
+    if (!scenario || scenarioDone) return
+    setPickedS(i)
+    if (i === scenario.answer) {
+      if (mainDone) markCheck(chapterId)
+    } else if (!wrongS.includes(i)) {
+      setWrongS((w) => [...w, i])
+    }
+  }
+
+  return (
+    <section className="check" aria-labelledby={`check-${chapterId}`}>
+      <h2 id={`check-${chapterId}`}>{t(ui.checkTitle)}</h2>
+      <QuestionBlock
+        question={question}
+        label={t(ui.checkTitle)}
+        showLabel={false}
+        done={mainDone}
+        picked={picked}
+        wrongPicks={wrongPicks}
+        onChoose={choose}
+      />
+      {scenario && (
+        <QuestionBlock
+          question={scenario}
+          label={t(ui.scenarioTitle)}
+          showLabel
+          done={scenarioDone}
+          picked={pickedS}
+          wrongPicks={wrongS}
+          onChoose={chooseScenario}
+        />
+      )}
+      {passed && <div className="feedback ok check-complete">✓ {t(ui.chapterDone)}</div>}
     </section>
   )
 }

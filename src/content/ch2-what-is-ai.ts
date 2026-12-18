@@ -35,6 +35,10 @@ export const chWhatIsAI: Chapter = {
       en: 'The scientific field called {{ai}} studies how machines can search, plan, recognize patterns, learn from data, and make decisions — problems that historically required something we call intelligence. A route planner finding the fastest path, a chess engine, a spam filter, a recommender system: this is {{scientific-ai}}. It is rigorous and decades old, and most of it — including the predictive machine learning behind recommendations and fraud detection — has nothing to do with writing text.',
       fa: 'حوزه علمی‌ای که {{ai}} نامیده می‌شود بررسی می‌کند که ماشین چگونه می‌تواند جست‌وجو کند، برنامه‌ریزی کند، الگو بشناسد، از داده بیاموزد و تصمیم بگیرد — مسائلی که در گذشته به چیزی نیاز داشتند که «هوش» می‌نامیم. مسیریابی که سریع‌ترین راه را پیدا می‌کند، موتور شطرنج، فیلتر هرزنامه، سامانهٔ توصیه‌گر: این‌ها {{scientific-ai}} هستند. دقیق‌اند و ده‌ها سال سابقه دارند، و بیشترشان — از جمله machine learning پیش‌بینانه پشت پیشنهادها و کشف تقلب — هیچ ربطی به نوشتن متن ندارد.',
     } },
+    { t: 'note', text: {
+      en: 'The other half of AI today is {{predictive-ai}}. A spam filter, a fraud detector, a recommender, or a handwriting reader does not write a story: it learns from examples to output a label, a score, or a ranking. When a bank, a hospital, or a news feed says “AI”, this is usually what it means — part of scientific/computational AI, not generative AI.',
+      fa: 'نیمهٔ دیگر هوش مصنوعی امروز {{predictive-ai}} است. فیلتر هرزنامه، کشف تقلب، سامانهٔ توصیه‌گر یا تشخیص‌دهندهٔ دست‌نوشته داستانی نمی‌نویسد: از نمونه‌ها می‌آموزد تا برچسب، امتیاز یا رتبه‌بندی تولید کند. وقتی یک بانک، بیمارستان یا خبرخوان می‌گوید «هوش مصنوعی»، معمولاً منظور همین است — بخشی از هوش مصنوعی علمی/محاسباتی، نه Generative AI.',
+    } },
     { t: 'h', text: { en: '3. Generative AI — what society calls “AI”', fa: '۳. Generative AI — آن‌چه جامعه «هوش مصنوعی» می‌نامد' } },
     { t: 'p', text: {
       en: 'When the news says “AI”, it usually means {{generative-ai}}: systems like {{llm}}s that produce new text, images, or code from patterns learned during training. It feels like intelligence because the output is fluent and novel — but the mechanism is prediction, not understanding (we will see exactly how in the next chapter).',
@@ -72,6 +76,31 @@ export const chWhatIsAI: Chapter = {
     explain: {
       en: 'It creates a novel output from learned patterns — that is generative AI. A deterministic system would always produce the same poem for the same request.',
       fa: 'خروجی نو و جدیدی از الگوهای آموخته‌شده می‌سازد — این یعنی Generative AI. یک سامانه قطعی برای همان درخواست همیشه همان شعر را تحویل می‌داد.',
+    },
+  },
+  scenario: {
+    q: {
+      en: 'A hospital uses a system that flags scans that look suspicious. It learned from thousands of labeled scans, and a radiologist reviews every flag. Which label fits best?',
+      fa: 'بیمارستانی سامانه‌ای به کار می‌برد که اسکن‌های مشکوک را علامت می‌زند. این سامانه از هزاران اسکن برچسب‌دار آموخته است و یک رادیولوژیست هر علامت را بررسی می‌کند. کدام برچسب مناسب‌تر است؟',
+    },
+    options: {
+      en: [
+        'A deterministic system — fixed rules, the same output every time',
+        'Generative AI — it creates new scans',
+        'Not AI — it is only a database lookup',
+        'Scientific/computational AI — predictive machine learning',
+      ],
+      fa: [
+        'یک سامانه قطعی — قواعد ثابت، هر بار همان خروجی',
+        'Generative AI — اسکن‌های تازه‌ای می‌سازد',
+        'هوش مصنوعی نیست — فقط جست‌وجو در یک database است',
+        'هوش مصنوعی علمی/محاسباتی — machine learning پیش‌بینانه',
+      ],
+    },
+    answer: 3,
+    explain: {
+      en: 'It learned from examples to output a flag — a prediction, not a fixed rule and not generated text. A human still reviews each flag.',
+      fa: 'از نمونه‌ها آموخته تا علامت بزند — یک prediction، نه قاعده‌ای ثابت و نه متن تولیدشده. همچنان انسان هر علامت را بررسی می‌کند.',
     },
   },
 }
