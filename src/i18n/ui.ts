@@ -176,15 +176,15 @@ export const ui = {
 
   roadmap: {
     laterLabel: { en: 'Later courses (not covered here)', fa: 'دوره‌های بعدی (اینجا پوشش داده نمی‌شوند)' },
-    agenticDeep: { en: 'A deeper Agentic AI course', fa: 'دوره عمیق‌تر Agentic AI' },
+    agenticDeep: { en: 'Agentic AI', fa: 'Agentic AI' },
     agenticDeepDesc: {
-      en: 'Longer-horizon agents, planning, memory, and evaluation.',
-      fa: 'agent‌های بلندمدت، برنامه‌ریزی، حافظه و ارزیابی.',
+      en: 'The Markdown standard, agent environments, and agent modes.',
+      fa: 'استاندارد Markdown، environment های agent و modes عامل.',
     },
-    mcp: { en: 'MCP, tools and sandboxes', fa: 'MCP، tools و sandbox' },
+    mcp: { en: 'AI Interfacing with Things', fa: 'AI Interfacing with Things' },
     mcpDesc: {
-      en: 'How agents connect to real tools safely.',
-      fa: 'چگونه agent‌ها به‌صورت ایمن به ابزارهای واقعی وصل می‌شوند.',
+      en: 'The MCP standard, Skills, and Tools — project-based.',
+      fa: 'استاندارد MCP، Skill ها و Tools — پروژه‌محور.',
     },
     logistics: { en: 'Logistics of AI', fa: 'لجستیک هوش مصنوعی' },
     logisticsDesc: {
