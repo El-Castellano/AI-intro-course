@@ -72,7 +72,7 @@ export const chWelcome: Chapter = {
     options: {
       en: [
         'Deriving the softmax function step by step',
-        'Explaining how an agent’s observe–think–act loop works',
+        'Explaining an agent’s observe–think–act loop',
         'Fine-tuning a model on your own GPU',
         'Datacenter cooling and power budgets',
       ],
@@ -96,16 +96,16 @@ export const chWelcome: Chapter = {
     },
     options: {
       en: [
-        'Derive the mathematics of transformer models',
+        'Derive the math of transformer models from scratch',
         'Build, deploy, and fine-tune an autonomous agent',
-        'Explain in one sentence each what a language model does, what simulated thinking is, and what makes a system an agent',
-        'Work out the power and cooling needs of a datacenter running AI models',
+        'One sentence each: model, simulated thinking, agent',
+        'Work out power and cooling needs of an AI datacenter',
       ],
       fa: [
-        'ریاضیات مدل‌های transformer را استخراج کنید',
+        'ریاضیات مدل‌های transformer را از پایه استخراج کنید',
         'یک agent خودمختار را بسازید، مستقر کنید و fine-tune کنید',
-        'هر کدام را در یک جمله توضیح دهید: Language Model چه می‌کند، simulated thinking چیست، و چه چیزی یک سامانه را agent می‌کند',
-        'نیاز برق و خنک‌سازی یک datacenter اجراکننده model‌های هوش مصنوعی را تعیین کنید',
+        'هر کدام در یک جمله: model، simulated thinking و agent',
+        'نیاز برق و خنک‌سازی یک datacenter هوش مصنوعی را تعیین کنید',
       ],
     },
     answer: 2,

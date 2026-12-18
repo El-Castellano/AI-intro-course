@@ -70,15 +70,15 @@ export const chLanguage: Chapter = {
     options: {
       en: [
         'The model searches a database for a stored answer.',
-        'The model stops and waits for a human to verify it.',
-        'The chunk is discarded and the sentence restarts.',
-        'The chosen chunk is appended and becomes part of the input for the next prediction.',
+        'The model waits for a human to check the chunk first.',
+        'The chunk is discarded and the sentence starts over.',
+        'The chunk is appended and becomes input for the next step.',
       ],
       fa: [
         'model در یک database به دنبال پاسخ ذخیره‌شده می‌گردد.',
-        'model متوقف می‌شود و منتظر تأیید انسان می‌ماند.',
+        'model منتظر می‌ماند تا انسان ابتدا chunk را بررسی کند.',
         'chunk دور انداخته می‌شود و جمله از نو شروع می‌شود.',
-        'chunk انتخاب‌شده افزوده می‌شود و بخشی از ورودی prediction بعدی می‌شود.',
+        'chunk افزوده می‌شود و ورودی گام بعدی می‌شود.',
       ],
     },
     answer: 3,
@@ -95,15 +95,15 @@ export const chLanguage: Chapter = {
     options: {
       en: [
         'It searched a second database the second time',
-        'It picks among plausible next chunks, and not always the top one — so one prompt can give different answers',
+        'It samples among likely next chunks — so one prompt can vary',
         'It learned from your surprise and changed its weights',
-        'It broke down — a model must always repeat the exact same sentence',
+        'It broke down — a model must repeat the exact same sentence',
       ],
       fa: [
         'بار دوم در یک database دیگر جست‌وجو کرد',
-        'در میان chunk‌های بعدی محتمل انتخاب می‌کند، نه همیشه بالاترین را — پس یک prompt می‌تواند پاسخ‌های متفاوت بدهد',
+        'در میان chunk‌های بعدی محتمل انتخاب می‌کند — پس یک prompt می‌تواند متفاوت باشد',
         'از تعجب شما یاد گرفت و وزن‌هایش را عوض کرد',
-        'خراب شده — model باید همیشه دقیقاً همان جمله را تکرار کند',
+        'خراب شده — model باید دقیقاً همان جمله را تکرار کند',
       ],
     },
     answer: 1,

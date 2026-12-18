@@ -77,13 +77,13 @@ export const chHistory: Chapter = {
       en: [
         'It made programs run without any hardware.',
         'It removed the need for anyone to translate intent into machine terms.',
-        'It let far more people express intent close to plain language, while the machine handled more detail itself.',
+        'It let far more people instruct the machine in near-plain language.',
         'It was the first language to give machines an environment.',
       ],
       fa: [
         'اجازه داد برنامه‌ها بدون هیچ سخت‌افزاری اجرا شوند.',
         'نیاز به ترجمه نیت انسان به زبان ماشین را برای همه حذف کرد.',
-        'به افراد بسیار بیشتری اجازه داد نیتشان را نزدیک به زبان روزمره بیان کنند، در حالی که ماشین خودش جزئیات بیشتری را بر عهده گرفت.',
+        'به افراد بسیار بیشتری اجازه داد نزدیک به زبان روزمره به ماشین دستور دهند.',
         'اولین زبانی بود که به ماشین environment داد.',
       ],
     },
@@ -102,7 +102,7 @@ export const chHistory: Chapter = {
       en: [
         'The code no longer contains any instructions',
         'Programs now run without any hardware',
-        'More people can express intent in near-plain language, while the machine handles more detail itself',
+        'More people can write it directly, and the machine handles more detail',
         'The code becomes harder to read, in exchange for more control — as with C++',
       ],
       fa: [

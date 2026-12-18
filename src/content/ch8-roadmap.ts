@@ -52,14 +52,14 @@ export const chRoadmap: Chapter = {
     },
     options: {
       en: [
-        'Agentic AI',
-        'Logistics of AI',
+        'Agentic AI — Markdown and modes',
+        'Logistics of AI — running at scale',
         'AI Interfacing with Things',
         'This introductory course',
       ],
       fa: [
-        'Agentic AI',
-        'Logistics of AI',
+        'Agentic AI — Markdown و modes',
+        'Logistics of AI — اجرا در مقیاس بزرگ',
         'AI Interfacing with Things',
         'همین دوره مقدماتی',
       ],
@@ -79,13 +79,13 @@ export const chRoadmap: Chapter = {
       en: [
         'Logistics of AI',
         'This introductory course, repeated',
-        'AI Interfacing with Things — the MCP standard, Skills, and Tools, project-based',
+        'AI Interfacing with Things — MCP, Skills, and Tools',
         'Agentic AI — the Markdown standard, environments, and modes',
       ],
       fa: [
         'Logistics of AI',
         'همین دورهٔ مقدماتی، دوباره',
-        'AI Interfacing with Things — استاندارد MCP، Skill ها و Tools، پروژه‌محور',
+        'AI Interfacing with Things — MCP، Skill ها و Tools',
         'Agentic AI — استاندارد Markdown، environment ها و modes',
       ],
     },

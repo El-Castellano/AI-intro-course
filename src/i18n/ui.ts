@@ -43,7 +43,7 @@ export const ui = {
   resetConfirm: { en: 'Reset progress, quiz score and language history?', fa: 'پیشرفت‌ها، نمره آزمون و تاریخچه زبان بازنشانی شود؟' },
 
   quizTitle: { en: 'Final quiz', fa: 'آزمون پایانی' },
-  quizIntro: { en: 'Eight questions covering the whole course. Wrong answers are retried at the end.', fa: 'هشت پرسش درباره کل دوره. پاسخ‌های نادرست در پایان دوباره آزموده می‌شوند.' },
+  quizIntro: { en: 'Eight questions covering the whole course. Each answer comes with feedback; missed questions can be retried at the end with a hint.', fa: 'هشت پرسش درباره کل دوره. پس از هر پاسخ بازخورد می‌بینید؛ پرسش‌های نادرست را می‌توانید در پایان با راهنما دوباره بیازمایید.' },
   questionOf: { en: 'Question', fa: 'پرسش' },
   of: { en: 'of', fa: 'از' },
   yourScore: { en: 'Your score', fa: 'نمره شما' },

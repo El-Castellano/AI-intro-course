@@ -21,10 +21,6 @@ export const chRecap: Chapter = {
     ],
   },
   blocks: [
-    { t: 'p', text: {
-      en: 'Three ideas carry this whole course: prediction (not lookup), simulated thinking (not a mind), and the loop (not an answer box). The cards below are the beliefs that most often get in the way — flip each one.',
-      fa: 'سه ایده کل این دوره را حمل می‌کنند: prediction (نه جست‌وجو)، simulated thinking (نه ذهن)، و loop (نه جعبه پاسخ). کارت‌های زیر باورهایی‌اند که بیشتر از همه سد راه می‌شوند — هر کدام را برگردانید.',
-    } },
     { t: 'key', text: {
       en: 'If you remember one sentence: a language model predicts the next chunk, simulated thinking chains those predictions, and an agent runs that chain inside an environment until something gets done.',
       fa: 'اگر فقط یک جمله را نگه می‌دارید: Language Model chunk بعدی را پیش‌بینی می‌کند، simulated thinking این پیش‌بینی‌ها را زنجیر می‌کند، و agent آن زنجیره را در یک environment اجرا می‌کند تا کاری انجام شود.',
@@ -74,7 +70,7 @@ export const chRecap: Chapter = {
         ],
         [
           { en: 'deterministic system', fa: 'سامانهٔ قطعی' },
-          { en: 'Fixed rules: the same input always gives the same output. Engineering, not AI.', fa: 'قواعد ثابت: همان ورودی همیشه همان خروجی را می‌دهد. مهندسی است، نه هوش مصنوعی.' },
+          { en: 'Hand-written fixed rules, no learning from examples: same input, same output. Engineering, not AI.', fa: 'قواعد ثابت دست‌نویس، بدون یادگیری از نمونه‌ها: همان ورودی، همان خروجی. مهندسی است، نه هوش مصنوعی.' },
         ],
         [
           { en: 'Train of thought / simulated thinking', fa: 'Train of thought / simulated thinking' },
@@ -106,10 +102,9 @@ export const chRecap: Chapter = {
         ],
       ],
     },
-    { t: 'h', text: { en: 'Final quiz', fa: 'آزمون پایانی' } },
     { t: 'p', text: {
-      en: 'Eight questions, one per major idea. Wrong answers come back at the end with a hint — the “heavy” path: you do not move on until the idea lands.',
-      fa: 'هشت پرسش، یکی برای هر ایده اصلی. پاسخ‌های نادرست در پایان با راهنما بازمی‌گردند — مسیر سخت‌گیرانه: تا ایده جا نیفتد، جلو نمی‌روید.',
+      en: 'Three ideas carry this whole course: prediction (not lookup), simulated thinking (not a mind), and the loop (not an answer box). The cards below are the beliefs that most often get in the way — flip each one.',
+      fa: 'سه ایده کل این دوره را حمل می‌کنند: prediction (نه جست‌وجو)، simulated thinking (نه ذهن)، و loop (نه جعبه پاسخ). کارت‌های زیر باورهایی‌اند که بیشتر از همه سد راه می‌شوند — هر کدام را برگردانید.',
     } },
   ],
   check: {
@@ -120,13 +115,13 @@ export const chRecap: Chapter = {
     options: {
       en: [
         'The model looks up the correct answer in a table of facts.',
-        'The model estimates likely continuations and can be confidently wrong.',
+        'The model predicts likely text and can be confidently wrong.',
         'Agents and chatbots are the same thing with different names.',
         'Simulated thinking means the model has human consciousness.',
       ],
       fa: [
         'model پاسخ درست را در جدولی از واقعیت‌ها جست‌وجو می‌کند.',
-        'model ادامه‌های محتمل را تخمین می‌زند و می‌تواند با اطمینان اشتباه کند.',
+        'model متن محتمل را prediction می‌کند و می‌تواند با اطمینان اشتباه کند.',
         'agent و chatbot یک چیزند با نام‌های متفاوت.',
         'simulated thinking یعنی model آگاهی انسانی دارد.',
       ],
@@ -144,13 +139,13 @@ export const chRecap: Chapter = {
     },
     options: {
       en: [
-        'It predicted a plausible continuation; fluency is not truth, so important outputs must be checked',
+        'It predicted a plausible answer — fluency is not truth, so verify',
         'It looked up the wrong row in its fact table',
         'It has a mind that made an ordinary human mistake',
         'It is a deterministic system that gives every input the same answer',
       ],
       fa: [
-        'ادامه‌ای محتمل را prediction کرد؛ روانی سخن گفتن حقیقت نیست، پس خروجی‌های مهم باید بررسی شوند',
+        'پاسخ محتملی را prediction کرد — روانی سخن گفتن حقیقت نیست، پس راستی‌آزمایی کنید',
         'در جدول واقعیت‌هایش سطر اشتباه را جست‌وجو کرد',
         'ذهنی دارد که اشتباهی معمولیِ انسانی کرده است',
         'سامانه‌ای قطعی است که به هر ورودی همان پاسخ را می‌دهد',

@@ -47,10 +47,11 @@ docs/
   instructor-notes.md  ← 2-hour classroom run sheet, live demos, discussion prompts
 ```
 
-Every chapter follows one template: objectives → content blocks → interactive
-explainer(s) → Key idea callout → check-your-understanding question + applied
-scenario. The recap chapter adds misconception cards, the final quiz and an exit
-ticket; the “What is AI?” chapter adds the quick-classify strip.
+Every chapter follows one template: objectives → content blocks (including the
+Key idea callout) → interactive explainer(s) → check-your-understanding question
++ applied scenario. The recap chapter adds misconception cards and the final
+quiz before the check, plus an exit ticket after it; the “What is AI?” chapter
+adds the quick-classify strip after its explainers.
 
 The **2-hour** figure is classroom teaching time (instructor-led); see
 [docs/instructor-notes.md](docs/instructor-notes.md) for the run sheet.

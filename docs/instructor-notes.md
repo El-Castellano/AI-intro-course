@@ -1,9 +1,9 @@
 # Instructor notes — running the 2-hour session
 
-The site is the learner-facing text (about 2,000 words of read-along prose plus
-interactives). The **120-minute** budget is **classroom teaching time**, not
-self-paced reading time. This sheet turns the eight chapters into a facilitated
-session: teach briefly, run an explainer live, then discuss.
+The site is the learner-facing text (roughly 2,900 words of read-along prose and
+tables, plus interactives and quizzes). The **120-minute** budget is **classroom
+teaching time**, not self-paced reading time. This sheet turns the eight chapters
+into a facilitated session: teach briefly, run an explainer live, then discuss.
 
 > Self-paced students will finish in about 45–60 minutes. For a self-paced
 > offering, either say so in the syllabus or assign the scenario questions and
@@ -35,7 +35,11 @@ thinking switched off, then on.
 - **Ch. 2:** the point is the *sorting*, not memorizing three labels. Run the
   Quick classify strip as a whole-class vote before clicking. The taxonomy
   includes predictive machine learning (spam, recommender, fraud) — make sure
-  students leave knowing “AI” is not only generative.
+  students leave knowing “AI” is not only generative. The discriminator is
+  **hand-written rules vs. behaviour learned from examples** — not “same input,
+  same output” (a spam filter also returns the same label for the same email).
+  A chess engine is the acknowledged borderline case: hand-coded rules, but it
+  searches a decision space, which is why it sits in the AI tradition.
 - **Ch. 3:** the “context is instructions” note is the bridge to the Agentic AI
   follow-on (Markdown instructions sit in context).
 - **Ch. 4:** the timeline is a **selected analogy** about who can instruct a
@@ -56,7 +60,8 @@ thinking switched off, then on.
 ## Suggested homework / exit ticket
 
 - Ask students to complete the three **Exit ticket** prompts on the recap page
-  out loud (or in writing) before the quiz.
+  out loud (or in writing) after the final quiz and chapter check — they render
+  at the bottom of the recap page. The reveal state is not tracked.
 - Every chapter now ends with an applied **scenario** question in addition to
   the concept check; both must be solved to mark the chapter complete.
 - Encouraged follow-up after class: skim the recap page’s “terms you now own”

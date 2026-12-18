@@ -19,8 +19,8 @@ export const exampleItems: ExampleItem[] = [
     },
     cat: 'deterministic',
     why: {
-      en: 'Fixed rule: the same temperature always gives the same switch. It does not learn.',
-      fa: 'قاعدهٔ ثابت: همان دما همیشه همان نتیجه را می‌دهد. چیزی نمی‌آموزد.',
+      en: 'Hand-written rule: the same temperature always gives the same switch; nothing is learned.',
+      fa: 'قاعدهٔ دست‌نویس: همان دما همیشه همان نتیجه را می‌دهد؛ چیزی آموخته نمی‌شود.',
     },
   },
   {
@@ -31,8 +31,8 @@ export const exampleItems: ExampleItem[] = [
     },
     cat: 'scientific',
     why: {
-      en: 'Search and optimization over moves — classical scientific/computational AI, no text generation.',
-      fa: 'جست‌وجو و بهینه‌سازی روی حرکت‌ها — هوش مصنوعی علمی/محاسباتی کلاسیک، بدون تولید متن.',
+      en: 'Search and optimization over moves — classical AI: hand-coded rules, but it searches a decision space.',
+      fa: 'جست‌وجو و بهینه‌سازی روی حرکت‌ها — هوش مصنوعی کلاسیک: قواعد دست‌نویس، اما در فضایی از تصمیم‌ها جست‌وجو می‌کند.',
     },
   },
   {
@@ -72,15 +72,15 @@ export const exampleItems: ExampleItem[] = [
     },
   },
   {
-    id: 'route',
+    id: 'recommender',
     label: {
-      en: 'A map app finds the fastest route home.',
-      fa: 'یک برنامهٔ نقشه سریع‌ترین مسیر خانه را پیدا می‌کند.',
+      en: 'A streaming service predicts which film you will like.',
+      fa: 'یک سرویس پخش، فیلمی را که دوست خواهید داشت پیش‌بینی می‌کند.',
     },
     cat: 'scientific',
     why: {
-      en: 'Search and optimization over routes — classical scientific/computational AI.',
-      fa: 'جست‌وجو و بهینه‌سازی روی مسیرها — هوش مصنوعی علمی/محاسباتی کلاسیک.',
+      en: 'It learned from viewing examples to predict a score — predictive machine learning.',
+      fa: 'از نمونه‌های تماشا آموخته تا امتیازی را prediction کند — machine learning پیش‌بینانه.',
     },
   },
 ]

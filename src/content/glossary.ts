@@ -11,23 +11,23 @@ export const glossary: GlossaryEntry[] = [
     term: { en: 'Artificial intelligence (AI)', fa: 'هوش مصنوعی (AI)' },
     def: {
       en: 'The scientific and engineering field of making machines perform tasks that traditionally required intelligence: searching, planning, recognizing patterns, learning from data, and deciding.',
-      fa: 'حوزه علمی و مهندسی ساخت ماشینی برای انجام وظایفی که سنتاً به هوش نیاز داشتند: جست‌وجو، برنامه‌ریزی، الگوشناسی، تصمیم‌گیری.',
+      fa: 'حوزه علمی و مهندسی ساخت ماشینی برای انجام وظایفی که سنتاً به هوش نیاز داشتند: جست‌وجو، برنامه‌ریزی، الگوشناسی، یادگیری از داده و تصمیم‌گیری.',
     },
   },
   {
     id: 'deterministic',
     term: { en: 'Deterministic system', fa: 'سامانه قطعی' },
     def: {
-      en: 'A system with fixed rules: the same input always produces the same output. Accurate and repeatable, but it does not learn.',
-      fa: 'سامانه‌ای با قواعد ثابت: همان ورودی همیشه همان خروجی را می‌دهد. دقیق و تکرارپذیر است، اما چیزی نمی‌آموزد.',
+      en: 'A system whose behaviour is hand-written as fixed rules: the same input always produces the same output, and it does not learn from examples.',
+      fa: 'سامانه‌ای که رفتارش به‌صورت قواعد ثابت دست‌نویس شده است: همان ورودی همیشه همان خروجی را می‌دهد و از نمونه‌ها یاد نمی‌گیرد.',
     },
   },
   {
     id: 'scientific-ai',
     term: { en: 'Scientific / computational AI', fa: 'هوش مصنوعی علمی / محاسباتی' },
     def: {
-      en: 'The classical AI field: search, optimization, planning, and pattern recognition — including systems that never generate text.',
-      fa: 'حوزه کلاسیک هوش مصنوعی: جست‌وجو، بهینه‌سازی، برنامه‌ریزی و الگوشناسی — از جمله سامانه‌هایی که هرگز متن تولید نمی‌کنند.',
+      en: 'This course’s name for the non-generative part of the AI field: classical search, optimization, planning, pattern recognition, and predictive machine learning (spam filters, recommenders). Generative AI is the newer, generative branch of the same field.',
+      fa: 'نامی که این دوره برای بخش غیرتولیدی حوزه هوش مصنوعی به کار می‌برد: جست‌وجو، بهینه‌سازی، برنامه‌ریزی و الگوشناسی کلاسیک، به‌همراه machine learning پیش‌بینانه (فیلتر هرزنامه، سامانه‌های توصیه‌گر). Generative AI شاخهٔ تازه‌تر و تولیدی همان حوزه است.',
     },
   },
   {
@@ -128,10 +128,10 @@ export const glossary: GlossaryEntry[] = [
   },
   {
     id: 'agency',
-    term: { en: 'Agency', fa: 'Agency (اختیار)' },
+    term: { en: 'Agency', fa: 'Agency' },
     def: {
       en: 'How much a machine does on its own once instructed. Programming history is a story of rising agency.',
-      fa: 'میزان کاری که ماشین پس از دریافت دستور خودش انجام می‌دهد. تاریخ برنامه‌نویسی داستانی است از افزایش اختیار.',
+      fa: 'میزان کاری که ماشین پس از دریافت دستور خودش انجام می‌دهد. تاریخ برنامه‌نویسی داستانی است از افزایش agency.',
     },
   },
   {
