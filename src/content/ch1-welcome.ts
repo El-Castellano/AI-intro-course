@@ -1,0 +1,92 @@
+import type { Chapter } from '../data/types'
+
+export const chWelcome: Chapter = {
+  meta: {
+    id: 'welcome',
+    num: 0,
+    minutes: 10,
+    title: { en: 'Welcome & roadmap', fa: 'خوش آمدید و نقشه راه' },
+    animations: ['roadmap'],
+  },
+  objectives: {
+    en: [
+      'Know what this 2-hour course covers — and what it deliberately skips.',
+      'See the eight stops of the journey, from “what is AI” to a working picture of agents.',
+      'Know which follow-on courses exist and when you would take them.',
+    ],
+    fa: [
+      'بدانید این دوره ۲ ساعته چه چیزی را پوشش می‌دهد — و عمداً از چه چیزی صرف‌نظر می‌کند.',
+      'با هشت ایستگاه این مسیر آشنا شوید: از «هوش مصنوعی چیست» تا تصویری کارآمد از عامل‌ها.',
+      'بدانید دوره‌های بعدی چه هستند و چه زمانی مناسب شما هستند.',
+    ],
+  },
+  blocks: [
+    { t: 'p', text: {
+      en: 'Welcome. In two hours you will build an honest, working picture of what AI is today, how language models work at an analogy level, and — the main event — what an agent actually is. No coding background is required, and no equations will appear.',
+      fa: 'خوش آمدید. در دو ساعت یک تصویر درست و کارآمد از هوش مصنوعی امروز می‌سازید: اینکه زبان‌مدل‌ها در حد تشبیه چگونه کار می‌کنند و مهم‌تر از همه، عامل (Agent) واقعاً چیست. پیش‌نیاز برنامه‌نویسی لازم نیست و هیچ معادله‌ای هم در کار نخواهد بود.',
+    } },
+    { t: 'h', text: { en: 'What this course covers', fa: 'آن‌چه این دوره پوشش می‌دهد' } },
+    { t: 'ul', items: {
+      en: [
+        'The difference between scientific/computational AI, deterministic systems, and the generative AI that society calls “AI”.',
+        'A short, analogy-level picture of how a language model handles text.',
+        'The road from human calculators to modern programming — and toward giving machines agency.',
+        'Simulated thinking: how a model chains its own output into a train of thought.',
+        'Agents: model + simulated thinking + environment + actions, wrapped in a loop.',
+        'Common misconceptions, plus a short quiz to check yourself.',
+      ],
+      fa: [
+        'تفاوت هوش مصنوعی علمی/محاسباتی، سامانه‌های قطعی، و هوش مصنوعی تولیدی که جامعه آن را «هوش مصنوعی» می‌نامد.',
+        'یک تصویر کوتاه در حد تشبیه از نحوه کار مدل زبانی با متن.',
+        'مسیر از ماشین‌حساب‌های انسانی تا زبان‌های برنامه‌نویسی مدرن — و تا واگذاری اختیار به ماشین.',
+        'تفکر شبیه‌سازی‌شده: چگونه مدل، خروجی خود را به زنجیره‌ای از تفکر تبدیل می‌کند.',
+        'عامل‌ها: مدل + تفکر شبیه‌سازی‌شده + محیط + اقدام‌ها، در یک حلقه.',
+        'باورهای نادرست رایج و یک آزمون کوتاه برای سنجش خود.',
+      ],
+    } },
+    { t: 'h', text: { en: 'What we deliberately do not cover yet', fa: 'آن‌چه عمداً هنوز پوشش نمی‌دهیم' } },
+    { t: 'ul', items: {
+      en: [
+        'No math: no softmax, no embeddings derivations, no backpropagation.',
+        'No deep tokenization or model training internals.',
+        'No code — everything here is ideas you can explain in plain language.',
+        'No datacenter economics, power, cooling, or compute logistics. That material belongs to a separate, later course (see the roadmap at the end).',
+      ],
+      fa: [
+        'بدون ریاضی: نه softmax، نه مشتق‌گیری بردارسازی، نه پس‌انتشار.',
+        'بدون جزئیات عمیق توکن‌سازی یا درون‌مایه آموزش مدل.',
+        'بدون کد — همه آنچه اینجا می‌بینید ایده‌هایی است که می‌توانید به زبان ساده توضیح دهید.',
+        'بدون اقتصاد دیتا‌سنتر، برق، خنک‌سازی یا لجستیک محاسبات. این مطالب به دوره جداگانه‌ای در آینده تعلق دارد (نقشه راه انتهای دوره را ببینید).',
+      ],
+    } },
+    { t: 'key', text: {
+      en: 'Goal for the next two hours: leave able to explain — in one sentence each — what a language model does, what simulated thinking is, and what makes a system an agent.',
+      fa: 'هدف دو ساعت پیش رو: طوری اینجا را ترک کنید که بتوانید هر کدام را در یک جمله توضیح دهید: مدل زبانی چه می‌کند، تفکر شبیه‌سازی‌شده چیست، و چه چیزی یک سامانه را «عامل» می‌کند.',
+    } },
+  ],
+  check: {
+    q: {
+      en: 'Which topic belongs to this course?',
+      fa: 'کدام موضوع به این دوره تعلق دارد؟',
+    },
+    options: {
+      en: [
+        'Explaining how an agent’s observe–think–act loop works',
+        'Deriving the softmax function step by step',
+        'Datacenter cooling and power budgets',
+        'Fine-tuning a model on your own GPU',
+      ],
+      fa: [
+        'توضیح چگونگی حلقهٔ مشاهده–تفکر–اقدام یک عامل',
+        'استخراج گام‌به‌گام تابع softmax',
+        'خنک‌سازی و بودجه برق دیتا‌سنتر',
+        'آموزش دقیق (fine-tune) یک مدل روی پردازنده خودتان',
+      ],
+    },
+    answer: 0,
+    explain: {
+      en: 'The agent loop is the heart of this course. The other three belong to the math, infrastructure, and hands-on tracks — later courses.',
+      fa: 'حلقه عامل قلب این دوره است. سه مورد دیگر به مسیرهای ریاضی، زیرساخت و تمرین عملی تعلق دارند — دوره‌های بعدی.',
+    },
+  },
+}

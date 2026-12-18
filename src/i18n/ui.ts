@@ -1,0 +1,206 @@
+import type { Bi, BiList, Lang } from '../data/types'
+
+/** UI strings for shell + components. Content text lives in src/content/. */
+export const ui = {
+  siteTitle: { en: 'Agentic AI — Interactive Intro', fa: 'هوش مصنوعی عامل — معرفی تعاملی' },
+  courseTitle: { en: 'Agentic AI: A 2-Hour Introduction', fa: 'هوش مصنوعی عامل: معرفی ۲ ساعته' },
+  skipToContent: { en: 'Skip to content', fa: 'پرش به محتوا' },
+  menu: { en: 'Menu', fa: 'منو' },
+  closeMenu: { en: 'Close menu', fa: 'بستن منو' },
+  chapters: { en: 'Chapters', fa: 'فصل‌ها' },
+  chapter: { en: 'Chapter', fa: 'فصل' },
+  home: { en: 'Start here', fa: 'شروع اینجاست' },
+  glossaryNav: { en: 'Glossary', fa: 'واژه‌نامه' },
+  reference: { en: 'Reference', fa: 'مرجع' },
+  progressNav: { en: 'Progress', fa: 'پیشرفت' },
+  minutes: { en: 'min', fa: 'دقیقه' },
+  languageLabel: { en: 'Language', fa: 'زبان' },
+  switchLang: { en: 'فارسی', fa: 'English' },
+  themeLabel: { en: 'Theme', fa: 'پوسته' },
+  themeToDark: { en: 'Dark theme', fa: 'پوسته تیره' },
+  themeToLight: { en: 'Light theme', fa: 'پوسته روشن' },
+
+  objectives: { en: 'Learning objectives', fa: 'اهداف یادگیری' },
+  keyIdea: { en: 'Key idea', fa: 'ایده کلیدی' },
+  analogyLabel: { en: 'Analogy', fa: 'تشبیه' },
+  noteLabel: { en: 'Note', fa: 'یادداشت' },
+  checkTitle: { en: 'Check your understanding', fa: 'درک خود را بسنجید' },
+  correct: { en: 'Correct!', fa: 'درست است!' },
+  tryAgain: { en: 'Not quite — try again.', fa: 'درست نیست — دوباره تلاش کنید.' },
+  explanation: { en: 'Explanation', fa: 'توضیح' },
+  nextChapter: { en: 'Next chapter', fa: 'فصل بعدی' },
+  prevChapter: { en: 'Previous chapter', fa: 'فصل قبلی' },
+  chapterDone: { en: 'Chapter complete', fa: 'فصل کامل شد' },
+  interactiveExplainer: { en: 'Interactive explainer', fa: 'آموزش تعاملی' },
+
+  progressTitle: { en: 'Your progress', fa: 'پیشرفت شما' },
+  progressChapters: { en: 'Chapters complete', fa: 'فصل‌های کامل‌شده' },
+  progressChecks: { en: 'Checks passed', fa: 'آزمون‌های گذرانده' },
+  progressQuiz: { en: 'Final quiz score', fa: 'نمره آزمون پایانی' },
+  progressMisconceptions: { en: 'Misconceptions cleared', fa: 'باورهای نادرست اصلاح‌شده' },
+  notAttempted: { en: 'not attempted', fa: 'شروع‌نشده' },
+  resetProgress: { en: 'Reset all progress', fa: 'بازنشانی همه پیشرفت‌ها' },
+  resetConfirm: { en: 'Reset progress, quiz score and language history?', fa: 'پیشرفت‌ها، نمره آزمون و تاریخچه زبان بازنشانی شود؟' },
+
+  quizTitle: { en: 'Final quiz', fa: 'آزمون پایانی' },
+  quizIntro: { en: 'Eight questions covering the whole course. Wrong answers are retried at the end.', fa: 'هشت پرسش درباره کل دوره. پاسخ‌های نادرست در پایان دوباره آزموده می‌شوند.' },
+  questionOf: { en: 'Question', fa: 'پرسش' },
+  of: { en: 'of', fa: 'از' },
+  yourScore: { en: 'Your score', fa: 'نمره شما' },
+  startQuiz: { en: 'Start the quiz', fa: 'شروع آزمون' },
+  nextQuestion: { en: 'Next question', fa: 'پرسش بعدی' },
+  seeResults: { en: 'See results', fa: 'دیدن نتایج' },
+  retryMissed: { en: 'Retry missed questions', fa: 'تلاش دوباره برای پرسش‌های نادرست' },
+  quizPassed: { en: 'Well done — you passed.', fa: 'آفرین — قبول شدید.' },
+  quizRetryHint: { en: 'Review the hint, then answer again.', fa: 'راهنما را بخوانید و دوباره پاسخ دهید.' },
+  backToRecap: { en: 'Back to recap', fa: 'بازگشت به مرور' },
+
+  misTitle: { en: 'Common misconceptions', fa: 'باورهای نادرست رایج' },
+  misIntro: { en: 'Click each card to flip it and see what is actually going on.', fa: 'روی هر کارت کلیک کنید تا برگردد و واقعیت را ببینید.' },
+  flipCard: { en: 'Flip card', fa: 'برگرداندن کارت' },
+  cleared: { en: 'Cleared', fa: 'اصلاح شد' },
+  mythLabel: { en: 'What people say', fa: 'آن‌چه می‌گویند' },
+  truthLabel: { en: 'What is actually going on', fa: 'آن‌چه واقعاً رخ می‌دهد' },
+
+  glossaryTitle: { en: 'Glossary', fa: 'واژه‌نامه' },
+  glossaryHint: { en: 'Terms in the text link here. Tap a term for its definition.', fa: 'واژه‌های متن به اینجا پیوند دارند. روی واژه بزنید تا تعریفش را ببینید.' },
+  glossarySearch: { en: 'Search terms…', fa: 'جست‌وجوی واژه‌ها…' },
+  noResults: { en: 'No matching terms.', fa: 'واژه‌ای پیدا نشد.' },
+
+  roadmapTitle: { en: 'Where this course goes next', fa: 'این دوره به کجا می‌رود' },
+  roadmapLater: { en: 'Later courses', fa: 'دوره‌های بعدی' },
+
+  fallback3d: { en: 'Static view (3D animation reduced for this device)', fa: 'نمای ثابت (انیمیشن سه‌بعدی برای این دستگاه کاهش یافته)' },
+  reducedMotion: { en: 'Reduced motion is on — animations show step-by-step instead.', fa: 'حالت کاهش حرکت روشن است — انیمیشن‌ها گام‌به‌گام نمایش داده می‌شوند.' },
+
+  anim: {
+    aTitle: { en: 'Next-token roulette', fa: 'چرخ قرعه‌کشی توکن بعدی' },
+    aCaption: {
+      en: 'The model scores candidate next chunks, then picks one — and that pick becomes the new input.',
+      fa: 'مدل تکه‌های بعدی محتمل را امتیاز می‌دهد و یکی را برمی‌گزیند — و همان انتخاب، ورودی بعدی می‌شود.',
+    },
+    aSpin: { en: 'Predict next chunk', fa: 'پیش‌بینی تکه بعدی' },
+    aReset: { en: 'Start over', fa: 'از نو' },
+    aInput: { en: 'Input sentence', fa: 'جمله ورودی' },
+    aChosen: { en: 'Chosen chunk', fa: 'تکه انتخاب‌شده' },
+    aFeed: { en: 'output → input', fa: 'خروجی ← ورودی' },
+
+    bTitle: { en: 'Context spotlight', fa: 'نورافکن بافت' },
+    bCaption: {
+      en: 'Analogy: when picking the next chunk, the model weighs which earlier words matter most right now.',
+      fa: 'تشبیه: هنگام انتخاب تکه بعدی، مدل می‌سنجد کدام واژه‌های پیشین اکنون بیشتر اهمیت دارند.',
+    },
+    bHint: { en: 'Click a word to aim the spotlight.', fa: 'روی یک واژه کلیک کنید تا نورافکن بچرخد.' },
+    bRelevance: { en: 'Relevance to the query', fa: 'مرتبط بودن با پرسش' },
+
+    cTitle: { en: 'A train of thought', fa: 'زنجیره تفکر' },
+    cCaption: {
+      en: 'Each answer is fed back as the next input — a chain of simulated reasoning, one step at a time.',
+      fa: 'هر پاسخ به‌عنوان ورودی بعدی بازمی‌گردد — زنجیره‌ای از استدلال شبیه‌سازی‌شده، گام‌به‌گام.',
+    },
+    cAdd: { en: 'Add a reasoning step', fa: 'افزودن گام استدلال' },
+    cReset: { en: 'Clear', fa: 'پاک‌کردن' },
+    cModel: { en: 'LLM', fa: 'مدل زبانی' },
+    cTask: { en: 'Task: check a drone battery before flight', fa: 'وظیفه: بررسی باتری یک پهپاد پرواز' },
+    cFeed: {
+      en: 'each step is fed back as the next input',
+      fa: 'هر گام به‌عنوان ورودی بعدی بازمی‌گردد',
+    },
+
+    dTitle: { en: 'The agent loop', fa: 'حلقه عامل' },
+    dCaption: {
+      en: 'Observe → think → act → observe. The environment answers back, and the loop continues.',
+      fa: 'مشاهده ← تفکر ← اقدام ← مشاهده. محیط پاسخ می‌دهد و حلقه ادامه می‌یابد.',
+    },
+    dStep: { en: 'Next step', fa: 'گام بعدی' },
+    dReset: { en: 'Reset', fa: 'بازنشانی' },
+    dWith: { en: 'With simulated thinking', fa: 'با تفکر شبیه‌سازی‌شده' },
+    dWithout: { en: 'Without thinking (react only)', fa: 'بدون تفکر (فقط واکنش)' },
+    dObserve: { en: 'Observe', fa: 'مشاهده' },
+    dThink: { en: 'Think', fa: 'تفکر' },
+    dAct: { en: 'Act', fa: 'اقدام' },
+    dEnvNote: { en: 'The environment is where the agent looks and where its actions have effects.', fa: 'محیط جایی است که عامل می‌بیند و اقدام‌هایش در آنجا اثر می‌گذارد.' },
+    dLoops: { en: 'Loops completed', fa: 'حلقه‌های کامل‌شده' },
+
+    eTitle: { en: 'From calculators to agents', fa: 'از ماشین‌حساب تا عامل‌ها' },
+    eCaption: {
+      en: 'Each step made instruction easier — and gave the machine more agency.',
+      fa: 'در هر گام، دستور‌دادن آسان‌تر شد — و ماشین اختیار بیشتری یافت.',
+    },
+    eWho: { en: 'Who can instruct the machine', fa: 'چه کسی می‌تواند به ماشین دستور دهد' },
+    eAgency: { en: 'Machine agency', fa: 'اختیار ماشین' },
+    eScrub: { en: 'Select an era', fa: 'انتخاب یک دوره' },
+
+    fTitle: { en: 'The meaning landscape', fa: 'چشم‌انداز معنا' },
+    fCaption: {
+      en: 'Conceptual analogy only: words with similar meanings sit near each other. (No math in this course.)',
+      fa: 'فقط یک تشبیه مفهومی: واژه‌های هم‌معنا به هم نزدیک‌اند. (در این دوره ریاضی نداریم.)',
+    },
+    fHint: { en: 'Click a building to highlight its neighbours.', fa: 'روی ساختمانی کلیک کنید تا همسایگانش روشن شوند.' },
+    fDistricts: {
+      en: 'Districts: everyday life, engineering, emotions, science',
+      fa: 'ناحیه‌ها: زندگی روزمره، مهندسی، هیجان‌ها، علوم',
+    },
+
+    gTitle: { en: 'An agent in its environment', fa: 'عاملی در محیطش' },
+    gCaption: {
+      en: 'Aerospace example: an inspection agent observes the hangar, thinks, acts — and the environment reports back.',
+      fa: 'نمونه هوافضایی: یک عامل بازرسی آشیانه را می‌بیند، فکر می‌کند، اقدام می‌کند — و محیط گزارش می‌دهد.',
+    },
+    gGoal: { en: 'Goal: inspect all marked points', fa: 'هدف: بازرسی همه نقاط علامت‌گذاری‌شده' },
+    gStep: { en: 'Run one loop', fa: 'یک حلقه اجرا شود' },
+    gReset: { en: 'Reset', fa: 'بازنشانی' },
+    gThought: { en: 'Simulated thinking', fa: 'تفکر شبیه‌سازی‌شده' },
+    gFeedback: { en: 'Environment feedback', fa: 'بازخورد محیط' },
+    gDone: { en: 'All points inspected.', fa: 'همه نقاط بازرسی شدند.' },
+
+    hTitle: { en: 'Three machines people call “AI”', fa: 'سه ماشینی که به آن «هوش مصنوعی» می‌گویند' },
+    hCaption: {
+      en: 'Toggle between them to see how their inputs and outputs differ.',
+      fa: 'بین آن‌ها جابه‌جا شوید تا تفاوت ورودی و خروی‌شان را ببینید.',
+    },
+    hDeterministic: { en: 'Deterministic', fa: 'قطعی' },
+    hScientific: { en: 'Scientific / computational', fa: 'علمی / محاسباتی' },
+    hGenerative: { en: 'Generative (what society calls AI)', fa: 'تولیدی (آن‌چه جامعه هوش مصنوعی می‌نامد)' },
+    hInput: { en: 'Input', fa: 'ورودی' },
+    hOutput: { en: 'Output', fa: 'خروجی' },
+    hMachine: { en: 'Machine', fa: 'ماشین' },
+
+    roadmapTitle: { en: 'The course map', fa: 'نقشه دوره' },
+    roadmapCaption: {
+      en: 'Eight steps, two hours — from “what is AI” to a working picture of agents.',
+      fa: 'هشت گام، دو ساعت — از «هوش مصنوعی چیست» تا تصویری کارآمد از عامل‌ها.',
+    },
+    roadmapPick: { en: 'Click a stop to jump there.', fa: 'روی هر ایستگاه کلیک کنید تا بروید.' },
+  },
+
+  roadmap: {
+    laterLabel: { en: 'Later courses (not covered here)', fa: 'دوره‌های بعدی (اینجا پوشش داده نمی‌شوند)' },
+    agenticDeep: { en: 'A deeper Agentic AI course', fa: 'دوره عمیق‌تر هوش مصنوعی عامل' },
+    agenticDeepDesc: {
+      en: 'Longer-horizon agents, planning, memory, and evaluation.',
+      fa: 'عامل‌های بلندمدت، برنامه‌ریزی، حافظه و ارزیابی.',
+    },
+    mcp: { en: 'MCP, tools and sandboxes', fa: 'MCP، ابزارها و جعبه‌های شنی' },
+    mcpDesc: {
+      en: 'How agents connect to real tools safely.',
+      fa: 'چگونه عامل‌ها به‌صورت ایمن به ابزارهای واقعی وصل می‌شوند.',
+    },
+    logistics: { en: 'Logistics of AI', fa: 'لجستیک هوش مصنوعی' },
+    logisticsDesc: {
+      en: 'What it takes to run AI systems at scale (separate course).',
+      fa: 'اجرای سامانه‌های هوش مصنوعی در مقیاس بزرگ (دوره جداگانه).',
+    },
+  },
+} as const
+
+export type UiDict = typeof ui
+
+/** Type-safe lookup helpers. */
+export function tr(bi: Bi, lang: Lang): string {
+  return bi[lang]
+}
+
+export function trList(bi: BiList, lang: Lang): string[] {
+  return bi[lang]
+}
