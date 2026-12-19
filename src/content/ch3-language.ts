@@ -36,22 +36,22 @@ export const chLanguage: Chapter = {
     } },
     { t: 'h', text: { en: 'Step 2 — context: a spotlight on what came before', fa: 'گام ۲ — context: نورافکنی بر آنچه پیش آمده' } },
     { t: 'p', text: {
-      en: 'To guess what comes next, the model weighs the whole {{context}} — everything you have sent so far. Not every earlier chunk matters equally: some words are bright under the spotlight, others fade. The interactive below shows this as an analogy.',
-      fa: 'برای حدس آینده، model کل {{context}} را می‌سنجد — هر آنچه تا اینجا فرستاده‌اید. همه chunk‌های پیشین به یک اندازه اهمیت ندارند: بعضی واژه‌ها زیر spotlight روشن‌اند و بعضی کم‌رنگ. تصویر تعاملی زیر این را به‌صورت تشبیه نشان می‌دهد.',
+      en: 'To guess what comes next, the model weighs the whole {{context}} — everything you have sent so far. Not every earlier chunk matters equally: some words are bright under the spotlight, others fade — conceptually, this weighing is called {{attention}}. The interactive below shows this as an analogy.',
+      fa: 'برای حدس آینده، model کل {{context}} را می‌سنجد — هر آنچه تا اینجا فرستاده‌اید. همه chunk‌های پیشین به یک اندازه اهمیت ندارند: بعضی واژه‌ها زیر spotlight روشن‌اند و بعضی کم‌رنگ — مفهوماً این سنجش را {{attention}} می‌نامیم. تصویر تعاملی زیر این را به‌صورت تشبیه نشان می‌دهد.',
     } },
-    { t: 'h', text: { en: 'Step 3 — predict the next chunk', fa: 'گام ۳ — پیش‌بینی chunk بعدی' } },
+    { t: 'h', text: { en: 'Step 3 — {{next-token}}', fa: 'گام ۳ — {{next-token}}' } },
     { t: 'p', text: {
       en: 'From that context the model scores candidate next chunks: “sky” might be likely, “refrigerator” unlikely. One candidate is chosen — not always the top one, which is why the same prompt can give different answers. Then, crucially: the chosen chunk is appended, and the whole sentence becomes the input for the next round. Output feeds back in.',
       fa: 'از دل همان context، model به chunk‌های بعدیِ محتمل امتیاز می‌دهد: «آسمان» محتمل است، «یخچال» نه. یک گزینه انتخاب می‌شود — و همیشه بالاترین گزینه نیست؛ به همین دلیل یک prompt یکسان می‌تواند پاسخ‌های متفاوت بدهد. و نکته کلیدی: chunk انتخاب‌شده به جمله افزوده می‌شود و کل جمله ورودی دور بعد می‌شود. خروجی به ورودی بازمی‌گردد.',
     } },
     { t: 'note', text: {
-      en: 'This is a simplification, not a derivation. Real models use layers of computation built from these same ideas — but “score candidates from context, pick one, feed it back” is an honest mental model at this level.',
-      fa: 'این یک ساده‌سازی است، نه استخراج ریاضی. model‌های واقعی لایه‌هایی از محاسبه دارند که از همین ایده‌ها ساخته شده‌اند — اما «از context امتیاز گرفتن، یکی را انتخاب کردن و بازخورد دادن» در این سطح، یک مدل ذهنی درست است.',
+      en: 'This is a simplification, not a derivation. Real models use layers of computation built from these same ideas — but “score candidates from context, pick one, feed it back” is an honest mental model at this level. And because it predicts plausible text rather than checking facts, it can be fluently wrong — that is {{hallucination}}.',
+      fa: 'این یک ساده‌سازی است، نه استخراج ریاضی. model‌های واقعی لایه‌هایی از محاسبه دارند که از همین ایده‌ها ساخته شده‌اند — اما «از context امتیاز گرفتن، یکی را انتخاب کردن و بازخورد دادن» در این سطح، یک مدل ذهنی درست است. و چون متن محتمل را پیش‌بینی می‌کند نه اینکه واقعیت‌ها را بررسی کند، می‌تواند روان اما نادرست باشد — این همان {{hallucination}} است.',
     } },
     { t: 'h', text: { en: 'Where meaning fits', fa: 'معنا کجا جا می‌گیرد' } },
     { t: 'p', text: {
-      en: 'The model has no dictionary of definitions. Instead, things it has seen in similar situations end up behaving similarly — words used in similar contexts get similar treatment. Conceptually: a kind of landscape where nearby places mean similar things. (The 3D view below is a conceptual analogy; no math in this course.)',
-      fa: 'model فرهنگ لغتی از تعاریف ندارد. در عوض، چیزهایی که در موقعیت‌های مشابه دیده است شبیه هم رفتار می‌کنند — واژه‌هایی که در context‌های مشابه به کار رفته‌اند، شبیه‌تر در نظر گرفته می‌شوند. مفهومی بگوییم: چشم‌اندازی که جاهای نزدیک‌ترش معنای مشابهی دارند. (نمای سه‌بعدی زیر یک تشبیه مفهومی است؛ در این دوره ریاضی نداریم.)',
+      en: 'The model has no dictionary of definitions. Instead, things it has seen in similar situations end up behaving similarly — words used in similar contexts get similar treatment. Conceptually, this is a {{meaning-space}}: nearby places mean similar things. (The 3D view below is a conceptual analogy; no math in this course.)',
+      fa: 'model فرهنگ لغتی از تعاریف ندارد. در عوض، چیزهایی که در موقعیت‌های مشابه دیده است شبیه هم رفتار می‌کنند — واژه‌هایی که در context‌های مشابه به کار رفته‌اند، شبیه‌تر در نظر گرفته می‌شوند. مفهومی بگوییم، این یک {{meaning-space}} است: جاهای نزدیک‌تر معنای مشابهی دارند. (نمای سه‌بعدی زیر یک تشبیه مفهومی است؛ در این دوره ریاضی نداریم.)',
     } },
     { t: 'key', text: {
       en: 'At every step, a language model predicts a plausible next chunk from the context — then lives with that choice as input to the next step. It predicts; it does not look answers up.',

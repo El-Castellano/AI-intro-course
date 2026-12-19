@@ -31,14 +31,14 @@ export const chRoadmap: Chapter = {
         'Logistics of AI — what it takes to run AI systems at scale (named only here, by design).',
       ],
       fa: [
-        'Agentic AI — استاندارد Markdown، environment های agent و modes عامل.',
-        'AI Interfacing with Things — استاندارد MCP، Skill ها و Tools، به‌صورت پروژه‌محور.',
+        'Agentic AI — استاندارد Markdown، environment‌های agent و modes مربوط به agent.',
+        'AI Interfacing with Things — استاندارد MCP، Skill‌ها و Tools، به‌صورت پروژه‌محور.',
         'Logistics of AI — آنچه اجرای سامانه‌های هوش مصنوعی در مقیاس بزرگ لازم دارد (عمداً فقط نام برده می‌شود).',
       ],
     } },
     { t: 'note', text: {
-      en: 'Scope reminder: material about AI as a person, a company, or a nation — infrastructure, datacenter economics, power and compute — is deliberately absent here. It belongs solely to the Logistics of AI course, which is why it is only named, not introduced, below.',
-      fa: 'یادآوری دامنه: مطالب مربوط به هوش مصنوعی به‌مثابه شخص، شرکت یا ملت — زیرساخت، اقتصاد datacenter، برق و محاسبات — عمداً اینجا نیستند. آن‌ها تنها به دوره «Logistics of AI» تعلق دارند؛ به همین دلیل در ادامه فقط نام برده می‌شوند، نه معرفی.',
+      en: 'Scope reminder: material about AI as a person, a company, or a nation — infrastructure, datacenter economics, power and compute — is deliberately absent here. It belongs solely to the Logistics of AI course, which is why it is only named, not introduced, above.',
+      fa: 'یادآوری دامنه: مطالب مربوط به هوش مصنوعی به‌مثابه شخص، شرکت یا ملت — زیرساخت، اقتصاد datacenter، برق و محاسبات — عمداً اینجا نیستند. آن‌ها تنها به دوره «Logistics of AI» تعلق دارند؛ به همین دلیل در بالا فقط نام برده می‌شوند، نه معرفی.',
     } },
     { t: 'key', text: {
       en: 'You now own the vocabulary: model, chunk, context, simulated thinking, environment, decisions, agent, loop. Every future course — and every article you read — builds on these words.',
@@ -48,7 +48,7 @@ export const chRoadmap: Chapter = {
   check: {
     q: {
       en: 'Which follow-on course covers the MCP standard, Skills, and Tools?',
-      fa: 'کدام دوره بعدی استاندارد MCP، Skill ها و Tools را پوشش می‌دهد؟',
+      fa: 'کدام دوره بعدی استاندارد MCP، Skill‌ها و Tools را پوشش می‌دهد؟',
     },
     options: {
       en: [
@@ -67,32 +67,32 @@ export const chRoadmap: Chapter = {
     answer: 2,
     explain: {
       en: 'AI Interfacing with Things is the project-based course on the MCP standard, Skills, and Tools. Agentic AI covers the Markdown standard, environments, and modes; Logistics of AI covers running systems at scale.',
-      fa: 'دوره AI Interfacing with Things پروژه‌محور است و استاندارد MCP، Skill ها و Tools را پوشش می‌دهد. دوره Agentic AI به استاندارد Markdown، environment ها و modes می‌پردازد؛ و Logistics of AI به اجرای سامانه‌ها در مقیاس بزرگ.',
+      fa: 'دوره AI Interfacing with Things پروژه‌محور است و استاندارد MCP، Skill‌ها و Tools را پوشش می‌دهد. دوره Agentic AI به استاندارد Markdown، environment‌ها و modes مربوط به agent می‌پردازد؛ و Logistics of AI به اجرای سامانه‌ها در مقیاس بزرگ.',
     },
   },
   scenario: {
     q: {
-      en: 'A student has finished this intro and wants to build an agent that safely calls real tools. Which course comes next?',
-      fa: 'دانشجویی این معرفی را تمام کرده و می‌خواهد agent‌ی بسازد که tools واقعی را به‌صورت ایمن صدا بزند. کدام دورهٔ بعدی مناسب اوست؟',
+      en: 'A team wants to write an agent’s starting instructions as a reusable Markdown file and control how that agent behaves in its environment. Which follow-on course fits best?',
+      fa: 'تیمی می‌خواهد دستورهای آغازین یک agent را به‌صورت یک پروندهٔ Markdown قابل‌استفادهٔ مجدد بنویسد و نحوهٔ رفتار آن agent را در environment کنترل کند. کدام دورهٔ بعدی مناسب‌تر است؟',
     },
     options: {
       en: [
-        'Logistics of AI',
-        'This introductory course, repeated',
-        'AI Interfacing with Things — MCP, Skills, and Tools',
+        'Logistics of AI — infrastructure, power, and compute at scale',
         'Agentic AI — the Markdown standard, environments, and modes',
+        'AI Interfacing with Things — MCP, Skills, and Tools',
+        'This introductory course, repeated',
       ],
       fa: [
-        'Logistics of AI',
+        'Logistics of AI — زیرساخت، برق و محاسبات در مقیاس بزرگ',
+        'Agentic AI — استاندارد Markdown، environment‌ها و modes',
+        'AI Interfacing with Things — MCP، Skill‌ها و Tools',
         'همین دورهٔ مقدماتی، دوباره',
-        'AI Interfacing with Things — MCP، Skill ها و Tools',
-        'Agentic AI — استاندارد Markdown، environment ها و modes',
       ],
     },
-    answer: 2,
+    answer: 1,
     explain: {
-      en: 'Tools and the standard for connecting to them (MCP) are the core of AI Interfacing with Things. Agentic AI is the right next step for Markdown instructions, environments, and modes; Logistics of AI is the only one that touches infrastructure at scale.',
-      fa: 'Tools و استاندارد اتصال به آن‌ها (MCP) هستهٔ دوره AI Interfacing with Things هستند. برای نوشتن دستورها با Markdown و کار با environment ها و modes، گام بعدی Agentic AI است؛ و Logistics of AI تنها دوره‌ای است که به زیرساخت در مقیاس بزرگ می‌پردازد.',
+      en: 'Writing the starting instructions as a Markdown file and shaping how the agent behaves in its environment are the core of Agentic AI. AI Interfacing with Things focuses on connecting tools through MCP; Logistics of AI covers running systems at scale.',
+      fa: 'نوشتن دستورهای آغازین به‌صورت پروندهٔ Markdown و شکل دادن به رفتار agent در environment، هستهٔ دوره Agentic AI است. دوره AI Interfacing with Things بر اتصال tools از طریق MCP تمرکز دارد؛ و Logistics of AI اجرای سامانه‌ها در مقیاس بزرگ را پوشش می‌دهد.',
     },
   },
 }

@@ -184,7 +184,7 @@ export function FinalQuiz() {
       {(phase === 'done' || missedCount === 0) && (
         <div className="btn-row">
           <button type="button" className="btn ghost" onClick={start}>
-            {t(ui.startQuiz)}
+            {t(ui.retakeQuiz)}
           </button>
         </div>
       )}

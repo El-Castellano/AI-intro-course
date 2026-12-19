@@ -42,8 +42,8 @@ export const chAgents: Chapter = {
     } },
     { t: 'h', text: { en: 'The loop', fa: 'Agent loop' } },
     { t: 'p', text: {
-      en: 'Agents run a {{agent-loop}}: observe the environment, think about what to do next (simulated reasoning), act — then observe again, because every action changes what is there. With thinking switched off, the agent just reacts; with thinking on, it can plan a few steps ahead. The diagram below lets you run both.',
-      fa: 'Agent‌ها {{agent-loop}} را اجرا می‌کنند: environment را مشاهده می‌کنند، درباره اقدام بعدی فکر می‌کنند (simulated reasoning)، اقدام می‌کنند — و دوباره مشاهده، چون هر اقدام آنچه آنجاست را عوض می‌کند. با خاموش بودن simulated thinking، agent فقط واکنش نشان می‌دهد؛ با روشن بودن آن، می‌تواند چند گام جلوتر برنامه‌ریزی کند. نمودار زیر هر دو حالت را اجرا می‌کند.',
+      en: 'Agents run a {{agent-loop}}: observe the environment, think about what to do next (simulated thinking), act — then observe again, because every action changes what is there. With thinking switched off, the agent just reacts; with thinking on, it can plan a few steps ahead. The diagram below lets you run both.',
+      fa: 'Agent‌ها {{agent-loop}} را اجرا می‌کنند: environment را مشاهده می‌کنند، درباره اقدام بعدی فکر می‌کنند (simulated thinking)، اقدام می‌کنند — و دوباره مشاهده، چون هر اقدام آنچه آنجاست را عوض می‌کند. با خاموش بودن simulated thinking، agent فقط واکنش نشان می‌دهد؛ با روشن بودن آن، می‌تواند چند گام جلوتر برنامه‌ریزی کند. نمودار زیر هر دو حالت را اجرا می‌کند.',
     } },
     { t: 'h', text: { en: 'An environment means it produces something', fa: 'داشتن environment یعنی چیزی فراتر از پاسخ تولید می‌شود' } },
     { t: 'p', text: {
@@ -70,12 +70,12 @@ export const chAgents: Chapter = {
       ],
     } },
     { t: 'note', text: {
-      en: 'An action becomes real when it is wired to a {{tool}}. The AI Interfacing with Things course takes this further with the MCP standard, Skills, and Tools; here it is enough to see that an action changes the environment and its result returns as the next observation.',
-      fa: 'یک اقدام وقتی واقعی می‌شود که به یک {{tool}} وصل باشد. دورهٔ AI Interfacing with Things این را با استاندارد MCP، Skill ها و Tools جلو می‌برد؛ اینجا همین بس است که ببینیم اقدام environment را عوض می‌کند و نتیجه‌اش به‌عنوان مشاهدهٔ بعدی بازمی‌گردد.',
+      en: 'An action becomes real when it is wired to a {{tool}}. The AI Interfacing with Things course takes this further with the {{mcp}} standard, Skills, and Tools; here it is enough to see that an action changes the environment and its result returns as the next observation.',
+      fa: 'یک اقدام وقتی واقعی می‌شود که به یک {{tool}} وصل باشد. دورهٔ AI Interfacing with Things این را با استاندارد {{mcp}}، Skill‌ها و Tools جلو می‌برد؛ اینجا همین بس است که ببینیم اقدام environment را عوض می‌کند و نتیجه‌اش به‌عنوان مشاهدهٔ بعدی بازمی‌گردد.',
     } },
     { t: 'note', text: {
-      en: 'A plain chatbot is a model plus a conversation: it answers. Modern assistants blur the line by calling tools — but the clean difference is that an agent runs a loop in an environment and produces changes beyond the reply.',
-      fa: 'یک chatbot ساده یعنی یک model به‌علاوهٔ یک گفت‌وگو: پاسخ می‌دهد. دستیارهای امروزی با صدا زدن tools این مرز را محو می‌کنند — اما تفاوت روشن این است که agent یک loop را در یک environment اجرا می‌کند و تغییراتی فراتر از پاسخ تولید می‌کند.',
+      en: 'A plain {{chatbot}} is a model plus a conversation: it answers. Modern assistants blur the line by calling tools — but the clean difference is that an agent runs a loop in an environment and produces changes beyond the reply.',
+      fa: 'یک {{chatbot}} ساده یعنی یک model به‌علاوهٔ یک گفت‌وگو: پاسخ می‌دهد. دستیارهای امروزی با صدا زدن tools این مرز را محو می‌کنند — اما تفاوت روشن این است که agent یک loop را در یک environment اجرا می‌کند و تغییراتی فراتر از پاسخ تولید می‌کند.',
     } },
     { t: 'h', text: { en: 'A second case: triage, not hangar', fa: 'نمونهٔ دوم: بررسی خطا، نه آشیانه' } },
     { t: 'p', text: {

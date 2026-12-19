@@ -80,7 +80,7 @@ export const glossary: GlossaryEntry[] = [
   },
   {
     id: 'attention',
-    term: { en: 'Attention (conceptual)', fa: 'Attention (مفهومی)' },
+    term: { en: 'Attention', fa: 'Attention' },
     def: {
       en: 'The model weighing which earlier parts of the context matter most right now. We show it as a spotlight — an analogy, not the math.',
       fa: 'اینکه model می‌سنجد کدام بخش‌های پیشین context اکنون بیشتر اهمیت دارند. ما آن را به‌صورت spotlight نشان می‌دهیم — یک تشبیه، نه ریاضی.',
@@ -88,7 +88,7 @@ export const glossary: GlossaryEntry[] = [
   },
   {
     id: 'meaning-space',
-    term: { en: 'Meaning space (conceptual)', fa: 'Meaning space (مفهومی)' },
+    term: { en: 'Meaning space', fa: 'Meaning space' },
     def: {
       en: 'A conceptual picture: things used in similar contexts end up near each other, like neighbouring buildings in a city. Analogy only.',
       fa: 'تصویری مفهومی: چیزهایی که در context‌های مشابه به کار رفته‌اند در کنار هم می‌نشینند، مثل ساختمان‌های همسایه در یک شهر. فقط تشبیه.',
@@ -96,10 +96,10 @@ export const glossary: GlossaryEntry[] = [
   },
   {
     id: 'chain-of-thought',
-    term: { en: 'Train of thought (simulated thinking)', fa: 'Train of thought (simulated thinking)' },
+    term: { en: 'Train of thought', fa: 'Train of thought' },
     def: {
-      en: 'Feeding the model’s own output back as input, step by step, so each answer builds on the last. Text used as reasoning — not a human mind.',
-      fa: 'بازخورد دادن خروجیِ خودِ model به‌صورت گام‌به‌گام به ورودی، تا هر پاسخ بر پایه پیشین ساخته شود. متنی که به‌مثابه استدلال به کار می‌رود — نه ذهن انسانی.',
+      en: 'A form of simulated thinking: feeding the model’s own output back as input, step by step, so each answer builds on the last. Text used as reasoning — not a human mind.',
+      fa: 'شکلی از simulated thinking: بازخورد دادن خروجیِ خودِ model به‌صورت گام‌به‌گام به ورودی، تا هر پاسخ بر پایه پیشین ساخته شود. متنی که به‌مثابه استدلال به کار می‌رود — نه ذهن انسانی.',
     },
   },
   {
@@ -160,18 +160,10 @@ export const glossary: GlossaryEntry[] = [
   },
   {
     id: 'mcp',
-    term: { en: 'MCP (tools)', fa: 'MCP (tools)' },
+    term: { en: 'MCP', fa: 'MCP' },
     def: {
       en: 'A standard way for AI systems to connect to external tools. Covered in a follow-on course, not here.',
       fa: 'روشی استاندارد برای اتصال سامانه‌های هوش مصنوعی به ابزارهای خارجی. در یک دوره بعدی پوشش داده می‌شود، نه اینجا.',
-    },
-  },
-  {
-    id: 'sandbox',
-    term: { en: 'Sandbox', fa: 'Sandbox' },
-    def: {
-      en: 'A confined, safe place where an agent can act without risking the real system. Also a follow-on course topic.',
-      fa: 'محدوده‌ای امن که agent می‌تواند در آن اقدام کند بدون آنکه سامانه واقعی به خطر بیفتد. موضوع دوره بعدی نیز هست.',
     },
   },
 ]

@@ -15,6 +15,7 @@ npm install          # install dependencies
 npm run dev          # local dev server with hot reload
 npm run typecheck    # TypeScript check (no emit) — run before committing
 npm run build        # typecheck + production build into dist/
+npm run smoke        # bilingual content/glossary/answer-key checks
 npm run preview      # serve the built dist/ locally (verify base path + hash routes)
 ```
 

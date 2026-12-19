@@ -39,6 +39,8 @@ jobs:
 
       - run: npm run build
 
+      - run: npm run smoke
+
       # One-time repo setup required before the first successful run:
       # Settings → Pages → Build and deployment → Source: "GitHub Actions".
       # (configure-pages 404s until the Pages site exists; the enablement

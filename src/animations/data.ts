@@ -208,16 +208,16 @@ export interface KindExample {
 
 export const kindExamples: Record<'deterministic' | 'scientific' | 'generative', KindExample> = {
   deterministic: {
-    input: { en: 'Room = 30°C, limit = 22°C', fa: 'اتاق = ۳۰ درجه، حد = ۲۲ درجه' },
+    input: { en: 'Room = 30°C, limit = 22°C', fa: 'اتاق = 30 درجه، حد = 22 درجه' },
     machine: { en: 'Fixed rule', fa: 'قاعده ثابت' },
     machineSub: { en: 'if T > limit → ON', fa: 'اگر دما > حد → روشن' },
     output: { en: 'Cooling: ON (always)', fa: 'خنک‌سازی: روشن (همیشه)' },
   },
   scientific: {
-    input: { en: 'Map: A→B→D = 7, A→C→D = 5', fa: 'نقشه: A→B→D = 7، A→C→D = 5' },
-    machine: { en: 'Search & optimize', fa: 'جست‌وجو و بهینه‌سازی' },
-    machineSub: { en: 'try routes, keep the best', fa: 'آزمودن مسیرها، نگه‌داشتن بهترین' },
-    output: { en: 'Shortest route: A→C→D', fa: 'کوتاه‌ترین مسیر: A→C→D' },
+    input: { en: 'Email: “Claim your prize now!”', fa: 'ایمیل: «همین حالا جایزه‌ات را بگیر!»' },
+    machine: { en: 'Predictive ML model', fa: 'مدل machine learning پیش‌بینانه' },
+    machineSub: { en: 'learned from labeled examples', fa: 'آموخته از نمونه‌های برچسب‌دار' },
+    output: { en: 'Label: spam → move to Junk', fa: 'برچسب: هرزنامه ← انتقال به هرزنامه' },
   },
   generative: {
     input: { en: 'Prompt: a haiku about flight', fa: 'Prompt: هایکویی درباره پرواز' },

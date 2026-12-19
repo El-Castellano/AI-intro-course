@@ -71,8 +71,18 @@ export const finalQuiz: QuizQuestion[] = [
       fa: 'یک ترموستات زیر دمای تنظیم‌شده، هر بار و دقیقاً یکسان، گرمایش را روشن می‌کند. آن چیست؟',
     },
     options: {
-      en: ['Generative AI', 'A deterministic system', 'An agent', 'A language model'],
-      fa: ['Generative AI', 'یک سامانه قطعی', 'یک agent', 'یک Language Model'],
+      en: [
+        'An autonomous agent that plans several steps ahead',
+        'A deterministic system of fixed hand-written rules',
+        'A generative language model that writes new text',
+        'A predictive machine-learning model that labels data',
+      ],
+      fa: [
+        'یک agent خودمختار که از پیش چند گام برنامه‌ریزی می‌کند',
+        'یک سامانهٔ قطعی با قواعد ثابت و دست‌نویس',
+        'یک Language Model تولیدی که متن تازه می‌نویسد',
+        'یک مدل machine learning پیش‌بینانه که داده را برچسب می‌زند',
+      ],
     },
     answer: 1,
     explain: {
@@ -141,21 +151,21 @@ export const finalQuiz: QuizQuestion[] = [
     options: {
       en: [
         'Who can instruct the machine, and how much it does alone',
-        'Whether computers need electricity to run',
-        'The speed of electricity in the wires',
-        'Whether programs can make mistakes at all',
+        'How much faster the same instructions execute on the same hardware',
+        'Whether programs can contain mistakes and ever need debugging',
+        'Which physical hardware is required to run any program at all',
       ],
       fa: [
         'اینکه چه کسی می‌تواند به ماشین دستور دهد و ماشین خودش چقدر انجام می‌دهد',
-        'اینکه کامپیوترها برای کار به برق نیاز دارند یا نه',
-        'سرعت برق در سیم‌ها',
-        'اینکه آیا برنامه‌ها به‌کلی می‌توانند اشتباه کنند یا نه',
+        'اینکه همان دستورها روی همان سخت‌افزار چقدر سریع‌تر اجرا می‌شوند',
+        'اینکه آیا برنامه‌ها می‌توانند اشتباه داشته باشند و به اشکال‌زدایی نیاز پیدا کنند',
+        'اینکه برای اجرای هر برنامه چه سخت‌افزار فیزیکی لازم است',
       ],
     },
     answer: 0,
     explain: {
-      en: 'The through-line of the history chapter: easier instruction + more machine agency at every step.',
-      fa: 'محور فصل تاریخ: در هر گام، دستور دادن آسان‌تر و agency ماشین بیشتر.',
+      en: 'The through-line of the history chapter is who can instruct the machine and how much it does on its own — not raw execution speed. Easier instruction + more machine agency at every step.',
+      fa: 'محور فصل تاریخ این است که چه کسی می‌تواند به ماشین دستور دهد و ماشین خودش چقدر انجام می‌دهد — نه سرعت خام اجرا. در هر گام، دستور دادن آسان‌تر و agency ماشین بیشتر.',
     },
   },
   {

@@ -30,7 +30,7 @@ languages; cells may contain `{{glossary-id}}` links.
 - Formal-educational tone, addressed to the learner.
 - **Specialized terms stay in English** inside Farsi text: `Language Model`, `model`,
   `token`, `chunk`, `prompt`, `context`, `chatbot`, `agent`, `environment`, `loop`,
-  `simulated thinking`, `Train of thought`, `Generative AI`, `attention`, `sandbox`,
+  `simulated thinking`, `Train of thought`, `Generative AI`, `attention`,
   `hallucination`, `Large language model (LLM)`. Keep `هوش مصنوعی` (AI) and everyday
   vocabulary in Farsi.
 - Persian numerals in prose (۰۱۲۳۴۵۶۷۸۹): «۲ ساعته», «۴۱ درصد».
@@ -64,6 +64,10 @@ Ids must exist in `src/content/glossary.ts`. To add a term, append an entry ther
 - Exit ticket: `src/content/exitTicket.ts` (three prompts + model answers).
 - Interface labels for all of the above live in `src/i18n/ui.ts`
   (`scenarioTitle`, `examples.*`, `exitReveal`, `exitHide`).
+- **Persistence:** only chapter completion (check + scenario solved), first-try
+  quiz best score, flipped misconceptions, and visited chapters are stored in
+  `localStorage` (`ai-course-progress`). In-progress check/quiz answers and
+  exit-ticket reveals reset on reload by design.
 
 ## Instructor-facing material
 
@@ -91,5 +95,6 @@ are in `src/i18n/ui.ts` under `anim.*`.
 ```bash
 npm run typecheck   # must pass
 npm run build       # must produce dist/
+npm run smoke       # bilingual parity, answer keys, glossary coverage
 npm run preview     # click through both languages
 ```

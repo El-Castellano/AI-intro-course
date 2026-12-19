@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useLang } from '../i18n/LangContext'
 import { ui } from '../i18n/ui'
 import { useReducedMotion } from '../hooks/useMotion'
@@ -16,6 +16,11 @@ export function AttentionSpotlight() {
   const reduced = useReducedMotion()
   const sentence = spotlightSentence[lang]
   const [query, setQuery] = useState<number | null>(null)
+
+  // Language switch changes token count/grouping → clear the stale selection.
+  useEffect(() => {
+    setQuery(null)
+  }, [lang])
 
   function relevance(i: number): number {
     if (query === null) return 0.5

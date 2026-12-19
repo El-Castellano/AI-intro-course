@@ -34,13 +34,16 @@ export const ui = {
   interactiveExplainer: { en: 'Interactive explainer', fa: 'آموزش تعاملی' },
 
   progressTitle: { en: 'Your progress', fa: 'پیشرفت شما' },
-  progressChapters: { en: 'Chapters complete', fa: 'فصل‌های کامل‌شده' },
+  progressChapters: { en: 'Chapters visited', fa: 'فصل‌های بازدیدشده' },
   progressChecks: { en: 'Checks passed', fa: 'آزمون‌های گذرانده' },
   progressQuiz: { en: 'Final quiz score', fa: 'نمره آزمون پایانی' },
   progressMisconceptions: { en: 'Misconceptions cleared', fa: 'باورهای نادرست اصلاح‌شده' },
   notAttempted: { en: 'not attempted', fa: 'شروع‌نشده' },
   resetProgress: { en: 'Reset all progress', fa: 'بازنشانی همه پیشرفت‌ها' },
-  resetConfirm: { en: 'Reset progress, quiz score and language history?', fa: 'پیشرفت‌ها، نمره آزمون و تاریخچه زبان بازنشانی شود؟' },
+  resetConfirm: {
+    en: 'Reset all progress and quiz score? This cannot be undone.',
+    fa: 'همهٔ پیشرفت‌ها و نمرهٔ آزمون بازنشانی شوند؟ این کار برگشت‌پذیر نیست.',
+  },
 
   quizTitle: { en: 'Final quiz', fa: 'آزمون پایانی' },
   quizIntro: { en: 'Eight questions covering the whole course. Each answer comes with feedback; missed questions can be retried at the end with a hint.', fa: 'هشت پرسش درباره کل دوره. پس از هر پاسخ بازخورد می‌بینید؛ پرسش‌های نادرست را می‌توانید در پایان با راهنما دوباره بیازمایید.' },
@@ -48,6 +51,7 @@ export const ui = {
   of: { en: 'of', fa: 'از' },
   yourScore: { en: 'Your score', fa: 'نمره شما' },
   startQuiz: { en: 'Start the quiz', fa: 'شروع آزمون' },
+  retakeQuiz: { en: 'Retake quiz', fa: 'آزمون مجدد' },
   nextQuestion: { en: 'Next question', fa: 'پرسش بعدی' },
   seeResults: { en: 'See results', fa: 'دیدن نتایج' },
   retryMissed: { en: 'Retry missed questions', fa: 'تلاش دوباره برای پرسش‌های نادرست' },
@@ -72,6 +76,9 @@ export const ui = {
 
   fallback3d: { en: 'Static view (3D animation reduced for this device)', fa: 'نمای ثابت (انیمیشن سه‌بعدی برای این دستگاه کاهش یافته)' },
   reducedMotion: { en: 'Reduced motion is on — animations show step-by-step instead.', fa: 'حالت کاهش حرکت روشن است — انیمیشن‌ها گام‌به‌گام نمایش داده می‌شوند.' },
+  loading3d: { en: 'Loading 3D view…', fa: 'بارگذاری نمای سه‌بعدی…' },
+  show2d: { en: 'Switch to 2D map', fa: 'رفتن به نقشهٔ دوبعدی' },
+  show3d: { en: 'Show 3D city', fa: 'نمایش شهر سه‌بعدی' },
 
   scenarioTitle: { en: 'Apply it — scenario', fa: 'به‌کار ببندید — سناریو' },
   exitReveal: { en: 'Reveal model answer', fa: 'نمایش پاسخ نمونه' },
@@ -114,8 +121,8 @@ export const ui = {
 
     cTitle: { en: 'A train of thought', fa: 'Train of thought' },
     cCaption: {
-      en: 'Each answer is fed back as the next input — a chain of simulated reasoning, one step at a time.',
-      fa: 'هر پاسخ به‌عنوان ورودی بعدی بازمی‌گردد و train of thought را می‌سازد — گام‌به‌گام.',
+      en: 'Each answer is fed back as the next input — a chain of simulated thinking, one step at a time.',
+      fa: 'هر پاسخ به‌عنوان ورودی بعدی بازمی‌گردد — زنجیره‌ای از simulated thinking، گام‌به‌گام.',
     },
     cAdd: { en: 'Add a reasoning step', fa: 'افزودن گام استدلال' },
     cReset: { en: 'Clear', fa: 'پاک‌کردن' },
@@ -198,12 +205,12 @@ export const ui = {
     agenticDeep: { en: 'Agentic AI', fa: 'Agentic AI' },
     agenticDeepDesc: {
       en: 'The Markdown standard, agent environments, and agent modes.',
-      fa: 'استاندارد Markdown، environment های agent و modes عامل.',
+      fa: 'استاندارد Markdown، environment‌های agent و modes مربوط به agent.',
     },
     mcp: { en: 'AI Interfacing with Things', fa: 'AI Interfacing with Things' },
     mcpDesc: {
       en: 'The MCP standard, Skills, and Tools — project-based.',
-      fa: 'استاندارد MCP، Skill ها و Tools — پروژه‌محور.',
+      fa: 'استاندارد MCP، Skill‌ها و Tools — پروژه‌محور.',
     },
     logistics: { en: 'Logistics of AI', fa: 'لجستیک هوش مصنوعی' },
     logisticsDesc: {

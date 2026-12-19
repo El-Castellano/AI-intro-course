@@ -22,12 +22,12 @@ export const chHistory: Chapter = {
   },
   blocks: [
     { t: 'p', text: {
-      en: 'The story of automation is usually told as a story about speed. A better framing is a story about agency: who can tell the machine what to do, and how much the machine then does on its own.',
-      fa: 'داستان خودکارسازی معمولاً داستان سرعت تعریف می‌شود. قاب بهتری در کار است: داستان agency — اینکه چه کسی می‌تواند به ماشین دستور دهد و ماشین پس از آن خودش تا چه حد پیش می‌رود.',
+      en: 'The story of automation is usually told as a story about speed. A better framing is a story about {{agency}}: who can tell the machine what to do, and how much the machine then does on its own.',
+      fa: 'داستان خودکارسازی معمولاً داستان سرعت تعریف می‌شود. قاب بهتری در کار است: داستان {{agency}} — اینکه چه کسی می‌تواند به ماشین دستور دهد و ماشین پس از آن خودش تا چه حد پیش می‌رود.',
     } },
     { t: 'note', text: {
       en: 'One honest caveat: this is a selected story about who can give instructions — not the actual lineage of AI. Language models grew out of statistics and machine learning, not out of C++ or Python. The line is drawn to make agency visible; read it as an analogy, not as the history of the field.',
-      fa: 'یک تذکر صادقانه: این یک روایت گزیده دربارهٔ اینکه چه کسی می‌تواند دستور دهد است — نه تبار واقعی هوش مصنوعی. Language Model ها از آمار و machine learning درآمدند، نه از C++ یا Python. این خط برای دیده‌شدن agency کشیده شده است؛ آن را تشبیه بخوانید، نه تاریخ این حوزه.',
+      fa: 'یک تذکر صادقانه: این یک روایت گزیده دربارهٔ اینکه چه کسی می‌تواند دستور دهد است — نه تبار واقعی هوش مصنوعی. Language Model‌ها از آمار و machine learning درآمدند، نه از C++ یا Python. این خط برای دیده‌شدن agency کشیده شده است؛ آن را تشبیه بخوانید، نه تاریخ این حوزه.',
     } },
     { t: 'ul', items: {
       en: [

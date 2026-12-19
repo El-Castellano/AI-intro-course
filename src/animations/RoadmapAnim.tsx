@@ -64,7 +64,7 @@ export function RoadmapAnim() {
               textAnchor="middle"
               fontSize="12"
               fontWeight="700"
-              fill={i === pos ? '#fff' : 'var(--accent)'}
+              fill={i === pos ? 'var(--on-accent)' : 'var(--accent)'}
             >
               {faNum(i)}
             </text>

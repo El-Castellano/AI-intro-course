@@ -121,7 +121,7 @@ export function AgentLoop() {
                 textAnchor="middle"
                 fontSize="14"
                 fontWeight="700"
-                fill={active ? '#fff' : 'var(--accent)'}
+                fill={active ? 'var(--on-accent)' : 'var(--accent)'}
               >
                 {t(
                   id === 'observe'

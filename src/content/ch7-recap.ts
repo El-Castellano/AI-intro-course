@@ -61,7 +61,7 @@ export const chRecap: Chapter = {
           { en: 'The model weighing which parts of the context matter most right now.', fa: 'اینکه model می‌سنجد کدام بخش‌های context اکنون بیشترین اهمیت را دارند.' },
         ],
         [
-          { en: 'embeddings / meaning space', fa: 'embedding‌ها / meaning space' },
+          { en: 'meaning space', fa: 'meaning space' },
           { en: 'Conceptual picture: words used in similar contexts end up near each other.', fa: 'تصویری مفهومی: واژه‌هایی که در context‌های مشابه به کار رفته‌اند، نزدیک هم می‌نشینند.' },
         ],
         [

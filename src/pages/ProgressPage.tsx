@@ -8,7 +8,7 @@ export function ProgressPage() {
   const { t, faNum } = useLang()
   const { visited, checks, misCleared, quizBest, reset } = useProgress()
 
-  const pct = Math.round((checks.length / chapters.length) * 100)
+  const visitedPct = Math.round((visited.length / chapters.length) * 100)
 
   return (
     <article>
@@ -21,7 +21,7 @@ export function ProgressPage() {
             {faNum(visited.length)}/{faNum(chapters.length)}
           </p>
           <div className="progress-track" style={{ width: '100%' }}>
-            <div className="progress-fill" style={{ width: `${pct}%` }} />
+            <div className="progress-fill" style={{ width: `${visitedPct}%` }} />
           </div>
         </div>
 

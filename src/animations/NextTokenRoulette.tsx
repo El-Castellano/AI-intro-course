@@ -115,7 +115,7 @@ export function NextTokenRoulette() {
       {/* Input sentence = growing chips */}
       <p className="viz-note" lang={lang}>
         <strong>{t(ui.anim.aInput)}:</strong>{' '}
-        <span className="token-row">
+        <span className="token-row" lang={lang}>
           {tokens.map((tok, i) => (
             <span key={i} className="token-chip">
               {tok}

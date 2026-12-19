@@ -29,7 +29,7 @@ export const chThinking: Chapter = {
       en: 'Analogy: solving a problem on a scratchpad. You write a line, look at what you wrote, and the next line follows from it. You are not thinking in one giant leap — you are using your own writing as input. That is exactly the pattern here.',
       fa: 'تشبیه: حل مسئله روی یک برگه یادداشت. یک سطر می‌نویسید، به نوشته‌تان نگاه می‌کنید و سطر بعدی از دل آن درمی‌آید. در یک پرش بزرگ فکر نمی‌کنید — از نوشته خودتان به‌عنوان ورودی استفاده می‌کنید. دقیقاً همین الگو اینجا هم برقرار است.',
     } },
-    { t: 'h', text: { en: 'What a train of thought looks like', fa: 'Train of thought چه شکلی است' } },
+    { t: 'h', text: { en: 'What a {{chain-of-thought}} looks like', fa: '{{chain-of-thought}} چه شکلی است' } },
     { t: 'ul', items: {
       en: [
         'Restate the task in your own words (the model writes this down).',

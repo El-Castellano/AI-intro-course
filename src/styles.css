@@ -7,8 +7,10 @@
   --muted: #56617a;
   --border: #dce1ec;
   --accent: #2563eb;
+  --on-accent: #ffffff;
   --accent-soft: #e4edff;
   --success: #15803d;
+  --on-success: #ffffff;
   --success-soft: #e3f5e9;
   --danger: #c62828;
   --danger-soft: #fdeaea;
@@ -31,8 +33,10 @@ html.dark {
   --muted: #9ba7bf;
   --border: #2a3449;
   --accent: #6aa1ff;
+  --on-accent: #0b1424;
   --accent-soft: #1b2a4d;
   --success: #4ade80;
+  --on-success: #0b1424;
   --success-soft: #12311f;
   --danger: #f87171;
   --danger-soft: #3a1717;
@@ -81,7 +85,7 @@ a {
   inset-inline-start: 8px;
   top: -48px;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   padding: 8px 14px;
   border-radius: 0 0 8px 8px;
   z-index: 100;
@@ -524,7 +528,7 @@ li {
   border-radius: 8px;
   border: 1px solid var(--accent);
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   cursor: pointer;
   min-height: 40px;
 }
@@ -584,6 +588,13 @@ li {
   line-height: 1.6;
 }
 
+/* Localized sentences rendered inside the LTR diagram frame follow the
+   page language direction (the diagram structure itself stays LTR). */
+.viz-frame .viz-note[lang='fa'] {
+  direction: rtl;
+  text-align: right;
+}
+
 .viz-controls {
   display: flex;
   flex-wrap: wrap;
@@ -622,7 +633,7 @@ li {
 
 .seg button[aria-pressed='true'] {
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
 }
 
 .viz-note {
@@ -1044,7 +1055,7 @@ a.btn {
   align-items: center;
   justify-content: center;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   border-radius: 50%;
   font-size: 12px;
   font-weight: 700;
@@ -1061,6 +1072,10 @@ a.btn {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+}
+
+.spotlight[lang='fa'] {
+  direction: rtl;
 }
 
 .chip {
@@ -1113,6 +1128,10 @@ a.btn {
   gap: 6px;
 }
 
+.token-row[lang='fa'] {
+  direction: rtl;
+}
+
 .token-chip {
   background: var(--accent-soft);
   color: var(--accent);
@@ -1161,6 +1180,11 @@ a.btn {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
   gap: 10px;
+}
+
+.district-map[lang='fa'] {
+  direction: rtl;
+  text-align: right;
 }
 
 .district-zone {
@@ -1364,7 +1388,7 @@ a.btn {
 .ex-cat.is-correct {
   border-color: var(--success);
   background: var(--success);
-  color: #fff;
+  color: var(--on-success);
   font-weight: 600;
 }
 

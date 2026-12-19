@@ -26,7 +26,11 @@ function parseHash(): Route {
 function useRoute(): Route {
   const [route, setRoute] = useState<Route>(parseHash)
   useEffect(() => {
-    const onHash = () => setRoute(parseHash())
+    const onHash = () => {
+      // The skip link targets the in-page #main landmark, not a route.
+      if (window.location.hash === '#main') return
+      setRoute(parseHash())
+    }
     window.addEventListener('hashchange', onHash)
     return () => window.removeEventListener('hashchange', onHash)
   }, [])
@@ -155,7 +159,14 @@ function Shell() {
 
   return (
     <>
-      <a className="skip-link" href="#main">
+      <a
+        className="skip-link"
+        href="#main"
+        onClick={(e) => {
+          e.preventDefault()
+          mainRef.current?.focus()
+        }}
+      >
         {t(ui.skipToContent)}
       </a>
       <Header onMenu={() => setMenuOpen((v) => !v)} />
