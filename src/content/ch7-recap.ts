@@ -65,6 +65,14 @@ export const chRecap: Chapter = {
           { en: 'Conceptual picture: words used in similar contexts end up near each other.', fa: 'تصویری مفهومی: واژه‌هایی که در context‌های مشابه به کار رفته‌اند، نزدیک هم می‌نشینند.' },
         ],
         [
+          { en: 'training', fa: 'training' },
+          { en: 'The phase where a model adjusts its internal layout from lots of examples — not a stored answer table.', fa: 'مرحله‌ای که model چیدمان درونی خود را از نمونه‌های فراوان تنظیم می‌کند — نه جدول پاسخ ذخیره‌شده.' },
+        ],
+        [
+          { en: 'inference', fa: 'inference' },
+          { en: 'Using a trained model to choose likely next chunks from a context, one step at a time.', fa: 'به‌کارگیری model آموزش‌دیده برای انتخاب chunk‌های بعدی محتمل از context، گام‌به‌گام.' },
+        ],
+        [
           { en: 'Generative AI', fa: 'Generative AI' },
           { en: 'Systems that produce new text, images, or code from learned patterns.', fa: 'سامانه‌هایی که از الگوهای آموخته‌شده متن، تصویر یا کد تازه تولید می‌کنند.' },
         ],

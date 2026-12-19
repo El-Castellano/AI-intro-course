@@ -44,6 +44,7 @@ export type AnimationId =
   | 'F' // meaning-space city (3D)
   | 'G' // agent environment sandbox (3D)
   | 'H' // three kinds of AI machines (2D)
+  | 'I' // training → inference scatter on a coordinate system (3D)
   | 'misconceptions' // misconception flip cards (2D, recap chapter)
 
 export interface ChapterMeta {

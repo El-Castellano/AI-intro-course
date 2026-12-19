@@ -15,7 +15,7 @@ into a facilitated session: teach briefly, run an explainer live, then discuss.
 |---|---|---|---|---|---|
 | 0 | Welcome & roadmap | 10 | 5 teach · 3 map · 2 talk | Roadmap: click stops to preview the arc | “When you hear ‘AI’, what do you picture? Hold that answer — we will check it at the end.” |
 | 1 | What is AI? | 20 | 8 teach · 8 interactive · 4 talk | **Three machines** (H) → **Quick classify** strip | “Which of the three families would you trust with a payroll run? With a medical summary? Why?” |
-| 2 | How language is modeled | 15 | 6 teach · 6 demo · 3 talk | **Next-token roulette** (A), **Context spotlight** (B), **Meaning landscape** (F) | “The same prompt just gave two different answers. Bug, feature, or both?” |
+| 2 | How language is modeled | 15 | 6 teach · 6 demo · 3 talk | **Next-token roulette** (A), **Context spotlight** (B), **Meaning landscape** (F), **Training → inference** (I) — run training, then trace the chosen path | “The same prompt just gave two different answers. Bug, feature, or both?” |
 | 3 | From automation to agency | 20 | 10 teach · 4 demo · 6 talk | **Timeline** (E) — step through each era | “Where does tool use end and agency begin? And did Python really cause language models?” (use the caveat note) |
 | 4 | Simulated thinking | 15 | 6 teach · 5 demo · 4 talk | **Train of thought** (C) — add steps one at a time | “It wrote the intermediate steps itself. Does that make it reasoning? What is missing?” |
 | 5 | Agents and agentic AI | 20 | 8 teach · 6 demo · 6 talk | **Agent loop** (D) with thinking on/off → **Agent in its environment** (G) | “Chatbot or agent? Which of the three modes (reactive / planning / tool-using) fits the hangar drone?” |
@@ -41,7 +41,9 @@ thinking switched off, then on.
   A chess engine is the acknowledged borderline case: hand-coded rules, but it
   searches a decision space, which is why it sits in the AI tradition.
 - **Ch. 3:** the “context is instructions” note is the bridge to the Agentic AI
-  follow-on (Markdown instructions sit in context).
+  follow-on (Markdown instructions sit in context). The Training → inference
+  scatter (I) is a conceptual picture, not an algorithm — dots settle into
+  clusters during training; inference traces a chosen path between them.
 - **Ch. 4:** the timeline is a **selected analogy** about who can instruct a
   machine — not the real lineage of AI. The parallel sidebar (perceptron →
   backpropagation → transformers) is there so students do not leave thinking
@@ -52,7 +54,7 @@ thinking switched off, then on.
   previews AI Interfacing with Things.
 - **Reduced motion / low power:** all explainers remain usable — 2D/step
   fallbacks are built in. If a projector is slow, run the 2D interactives and
-  leave the 3D scenes (F, G) for laptops.
+  leave the 3D scenes (F, G, I) for laptops.
 - **Bilingual classes:** every string exists in English and Farsi; specialized
   terms stay in English in Farsi text by design. Switch language in the header
   at any point.

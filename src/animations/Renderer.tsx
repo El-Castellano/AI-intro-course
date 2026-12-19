@@ -8,6 +8,7 @@ import { TimelineAnim } from './TimelineAnim'
 import { MeaningCity } from './MeaningCity'
 import { AgentSandbox } from './AgentSandbox'
 import { ThreeKindsAI } from './ThreeKindsAI'
+import { TrainingInference } from './TrainingInference'
 import { Misconceptions } from '../components/Misconceptions'
 
 /** Maps a chapter's animation id to its component. */
@@ -31,6 +32,8 @@ export function AnimationRenderer({ id }: { id: AnimationId }) {
       return <AgentSandbox />
     case 'H':
       return <ThreeKindsAI />
+    case 'I':
+      return <TrainingInference />
     case 'misconceptions':
       return <Misconceptions />
   }

@@ -79,6 +79,8 @@ export const ui = {
   loading3d: { en: 'Loading 3D view…', fa: 'بارگذاری نمای سه‌بعدی…' },
   show2d: { en: 'Switch to 2D map', fa: 'رفتن به نقشهٔ دوبعدی' },
   show3d: { en: 'Show 3D city', fa: 'نمایش شهر سه‌بعدی' },
+  show2dView: { en: 'Switch to 2D view', fa: 'رفتن به نمای دوبعدی' },
+  show3dView: { en: 'Show 3D view', fa: 'نمایش نمای سه‌بعدی' },
 
   scenarioTitle: { en: 'Apply it — scenario', fa: 'به‌کار ببندید — سناریو' },
   exitReveal: { en: 'Reveal model answer', fa: 'نمایش پاسخ نمونه' },
@@ -179,6 +181,39 @@ export const ui = {
     gThought: { en: 'Simulated thinking', fa: 'Simulated thinking' },
     gFeedback: { en: 'Environment feedback', fa: 'بازخورد environment' },
     gDone: { en: 'All points inspected.', fa: 'همه نقاط بازرسی شدند.' },
+
+    iTitle: { en: 'Training and inference', fa: 'Training و inference' },
+    iCaption: {
+      en: 'Conceptual analogy only: training lets similar dots settle near each other; inference chooses a path between the settled dots. (No math in this course.)',
+      fa: 'فقط تشبیه مفهومی: Training نقطه‌های مشابه را نزدیک هم جا می‌دهد؛ inference مسیری میان نقطه‌های جا گرفته انتخاب می‌کند. (در این دوره ریاضی نداریم.)',
+    },
+    iHint: {
+      en: 'Run training first, then run inference to watch a path chosen between the dots.',
+      fa: 'نخست Training را اجرا کنید، سپس inference را اجرا کنید تا انتخاب مسیر میان نقطه‌ها را ببینید.',
+    },
+    iTrain: { en: 'Run training', fa: 'اجرای Training' },
+    iInfer: { en: 'Run inference', fa: 'اجرای inference' },
+    iReset: { en: 'Reset', fa: 'بازنشانی' },
+    iIdle: {
+      en: 'Ready — dots are scattered. Run training.',
+      fa: 'آماده — نقطه‌ها پراکنده‌اند. Training را اجرا کنید.',
+    },
+    iTraining: {
+      en: 'Training — dots are moving into place…',
+      fa: 'Training — نقطه‌ها در حال جا گرفتن‌اند…',
+    },
+    iTrained: {
+      en: 'Training done — similar dots now sit near each other. Run inference.',
+      fa: 'Training تمام شد — نقطه‌های مشابه اکنون نزدیک هم‌اند. inference را اجرا کنید.',
+    },
+    iInferring: {
+      en: 'Inference — a path is being chosen between the dots…',
+      fa: 'inference — مسیری میان نقطه‌ها انتخاب می‌شود…',
+    },
+    iDone: {
+      en: 'Inference done — one chosen path now connects the dots.',
+      fa: 'inference تمام شد — یک مسیر انتخاب‌شده اکنون نقطه‌ها را به هم وصل می‌کند.',
+    },
 
     hTitle: { en: 'Three machines people call “AI”', fa: 'سه ماشین که همه به آن‌ها «هوش مصنوعی» می‌گویند' },
     hCaption: {

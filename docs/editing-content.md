@@ -31,7 +31,7 @@ languages; cells may contain `{{glossary-id}}` links.
 - **Specialized terms stay in English** inside Farsi text: `Language Model`, `model`,
   `token`, `chunk`, `prompt`, `context`, `chatbot`, `agent`, `environment`, `loop`,
   `simulated thinking`, `Train of thought`, `Generative AI`, `attention`,
-  `hallucination`, `Large language model (LLM)`. Keep `هوش مصنوعی` (AI) and everyday
+  `hallucination`, `Training`, `inference`, `Large language model (LLM)`. Keep `هوش مصنوعی` (AI) and everyday
   vocabulary in Farsi.
 - Persian numerals in prose (۰۱۲۳۴۵۶۷۸۹): «۲ ساعته», «۴۱ درصد».
 - Diagram/animation internals keep Latin digits and `direction: ltr`.
@@ -80,14 +80,15 @@ demos, discussion prompts). Update it when chapter minutes change.
    (see `src/data/types.ts` for the shape).
 2. Register it in `src/content/index.ts` — array order **is** the navigation
    order and the prev/next order. Set `meta.num` (1..7; `0` = welcome).
-3. Pick its explainers from `meta.animations` (`'A'`…'H'`, `'roadmap'`,
+3. Pick its explainers from `meta.animations` (`'A'`…'I'`, `'roadmap'`,
    `'misconceptions'`). New animation components are registered in
    `src/animations/Renderer.tsx`.
 
 ## Editing animation data
 
 Shared bilingual animation content (timeline eras, sentences, districts,
-inspection points) is in `src/animations/data.ts`. Button labels and captions
+inspection points, training scatter dots and the inference path) is in
+`src/animations/data.ts`. Button labels and captions
 are in `src/i18n/ui.ts` under `anim.*`.
 
 ## Verification before you push

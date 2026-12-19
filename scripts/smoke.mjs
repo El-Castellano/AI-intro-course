@@ -313,6 +313,45 @@ try {
       fail(`anim.inspectionPoints[${i}]: x/z must be finite numbers`)
     }
   })
+  if (!Array.isArray(anim.spaceDotColors) || anim.spaceDotColors.length < 2 || anim.spaceDotColors.some((c) => !/^#[0-9a-f]{6}$/i.test(c))) {
+    fail('anim.spaceDotColors: expected at least 2 hex colors')
+  }
+  const dotIds = new Set()
+  if (!Array.isArray(anim.spaceDots) || anim.spaceDots.length === 0) {
+    fail('anim.spaceDots: expected non-empty array')
+  } else {
+    anim.spaceDots.forEach((d, i) => {
+      if (!isText(d.id) || dotIds.has(d.id)) fail(`anim.spaceDots[${i}].id: invalid/duplicate`)
+      else dotIds.add(d.id)
+      if (!Number.isInteger(d.group) || d.group < 0 || d.group >= (anim.spaceDotColors?.length ?? 0)) {
+        fail(`anim.spaceDots[${i}].group: invalid group index`)
+      }
+      for (const field of ['start', 'end']) {
+        const arr = d[field]
+        if (!Array.isArray(arr) || arr.length !== 3 || arr.some((n) => !Number.isFinite(n))) {
+          fail(`anim.spaceDots[${i}].${field}: expected [x, y, z]`)
+        }
+      }
+    })
+  }
+  if (!Array.isArray(anim.inferencePath) || anim.inferencePath.length < 2) {
+    fail('anim.inferencePath: expected at least 2 dot ids')
+  } else {
+    const seenPath = new Set()
+    anim.inferencePath.forEach((id, i) => {
+      if (!dotIds.has(id)) fail(`anim.inferencePath[${i}]: unknown dot "${id}"`)
+      if (seenPath.has(id)) fail(`anim.inferencePath[${i}]: duplicate dot "${id}"`)
+      seenPath.add(id)
+    })
+  }
+  if (
+    !anim.scatterTiming ||
+    !(anim.scatterTiming.trainMs > 0) ||
+    !(anim.scatterTiming.staggerMs > 0) ||
+    !(anim.scatterTiming.inferMs > 0)
+  ) {
+    fail('anim.scatterTiming: expected positive trainMs/staggerMs/inferMs')
+  }
   for (const kind of ['deterministic', 'scientific', 'generative']) {
     const ex = anim.kindExamples[kind]
     if (!ex) {

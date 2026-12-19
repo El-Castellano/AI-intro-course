@@ -16,6 +16,7 @@
   --danger-soft: #fdeaea;
   --warn-soft: #fff4d6;
   --warn-border: #e0b34d;
+  --path: #d97706;
   --key-soft: #e8f0ff;
   --key-border: #7aa2f7;
   --radius: 10px;
@@ -42,6 +43,7 @@ html.dark {
   --danger-soft: #3a1717;
   --warn-soft: #3a2f10;
   --warn-border: #c9a227;
+  --path: #fbbf24;
   --key-soft: #16233d;
   --key-border: #4f79d6;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
@@ -1205,6 +1207,30 @@ a.btn {
   flex-wrap: wrap;
   gap: 6px;
   margin-top: 8px;
+}
+
+/* Training → inference scatter (I) */
+.scatter-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.scatter-dot {
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.scatter-hop {
+  transition:
+    stroke-dashoffset 0.55s ease,
+    opacity 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scatter-dot,
+  .scatter-hop {
+    transition: none !important;
+  }
 }
 
 /* 3D canvas host */

@@ -241,6 +241,47 @@ export const shortLabels: Record<string, Bi> = {
   roadmap: { en: 'Next', fa: 'ادامه' },
 }
 
+/** I: training → inference scatter (dot coordinates in grid units). */
+export interface SpaceDot {
+  id: string
+  group: number
+  /** Scattered (untrained) position [x, y, z]. */
+  start: [number, number, number]
+  /** Clustered (trained) position [x, y, z]. */
+  end: [number, number, number]
+}
+
+export const spaceDotColors: string[] = ['#3b82f6', '#8b5cf6', '#f43f5e', '#10b981']
+
+export const spaceDots: SpaceDot[] = [
+  // group 0 — blue cluster
+  { id: 'd1', group: 0, start: [4.6, 2.2, 3.9], end: [-4.05, 1.45, -3.85] },
+  { id: 'd2', group: 0, start: [-1.8, 4.2, 2.6], end: [-2.35, 0.95, -3.9] },
+  { id: 'd3', group: 0, start: [2.9, 0.7, -4.4], end: [-4.2, 1.0, -2.35] },
+  { id: 'd4', group: 0, start: [-4.4, 2.8, 0.7], end: [-2.3, 1.4, -2.35] },
+  // group 1 — violet cluster
+  { id: 'd5', group: 1, start: [-3.9, 4.1, -2.2], end: [2.25, 1.45, -3.85] },
+  { id: 'd6', group: 1, start: [1.2, 3.3, 4.6], end: [3.95, 1.8, -3.9] },
+  { id: 'd7', group: 1, start: [4.8, 1.4, 0.2], end: [2.1, 1.2, -2.35] },
+  { id: 'd8', group: 1, start: [-0.6, 1.9, -4.7], end: [4.05, 1.55, -2.25] },
+  // group 2 — rose cluster
+  { id: 'd9', group: 2, start: [3.6, 4.3, 2.2], end: [-3.85, 2.15, 3.85] },
+  { id: 'd10', group: 2, start: [-2.7, 0.8, 4.4], end: [-2.15, 1.7, 3.9] },
+  { id: 'd11', group: 2, start: [0.8, 2.6, -0.6], end: [-4.0, 1.9, 2.35] },
+  { id: 'd12', group: 2, start: [-4.7, 1.6, -1.4], end: [-2.1, 2.3, 2.35] },
+  // group 3 — emerald cluster
+  { id: 'd13', group: 3, start: [2.2, 3.7, -2.4], end: [2.35, 1.15, 3.85] },
+  { id: 'd14', group: 3, start: [-1.4, 1.2, 0.9], end: [4.0, 1.65, 3.9] },
+  { id: 'd15', group: 3, start: [4.1, 0.6, -1.1], end: [2.15, 1.05, 2.35] },
+  { id: 'd16', group: 3, start: [-3.2, 3.5, 4.3], end: [4.05, 1.55, 2.25] },
+]
+
+/** Dots connected during inference, in path order. */
+export const inferencePath: string[] = ['d4', 'd8', 'd12', 'd16', 'd11']
+
+/** Timings shared by the 3D scene and the fallback step timers. */
+export const scatterTiming = { trainMs: 3600, staggerMs: 55, inferMs: 2600 }
+
 export function biText(b: Bi, lang: Lang): string {
   return b[lang]
 }

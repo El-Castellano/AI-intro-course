@@ -6,7 +6,7 @@ export const chLanguage: Chapter = {
     num: 2,
     minutes: 15,
     title: { en: 'How language is modeled', fa: 'زبان چگونه مدل می‌شود' },
-    animations: ['A', 'B', 'F'],
+    animations: ['A', 'B', 'F', 'I'],
   },
   objectives: {
     en: [
@@ -52,6 +52,11 @@ export const chLanguage: Chapter = {
     { t: 'p', text: {
       en: 'The model has no dictionary of definitions. Instead, things it has seen in similar situations end up behaving similarly — words used in similar contexts get similar treatment. Conceptually, this is a {{meaning-space}}: nearby places mean similar things. (The 3D view below is a conceptual analogy; no math in this course.)',
       fa: 'model فرهنگ لغتی از تعاریف ندارد. در عوض، چیزهایی که در موقعیت‌های مشابه دیده است شبیه هم رفتار می‌کنند — واژه‌هایی که در context‌های مشابه به کار رفته‌اند، شبیه‌تر در نظر گرفته می‌شوند. مفهومی بگوییم، این یک {{meaning-space}} است: جاهای نزدیک‌تر معنای مشابهی دارند. (نمای سه‌بعدی زیر یک تشبیه مفهومی است؛ در این دوره ریاضی نداریم.)',
+    } },
+    { t: 'h', text: { en: 'Training vs. inference', fa: 'Training در برابر inference' } },
+    { t: 'p', text: {
+      en: 'Two moments are easy to blur. During {{training}}, a model adjusts its internal layout by seeing lots of examples — pieces that behave alike slowly settle near each other. During {{inference}}, a trained model is put to work: the context fixes a starting point, and the model chooses a path from one likely next chunk to the next. The 3D view below shows both moments on one coordinate system — an analogy, not the math.',
+      fa: 'دو لحظه را به‌آسانی می‌توان با هم اشتباه گرفت. در {{training}}، model چیدمان درونی خود را با دیدن نمونه‌های فراوان تنظیم می‌کند — قطعه‌هایی که شبیه هم رفتار می‌کنند کم‌کم نزدیک هم جا می‌گیرند. در {{inference}}، model آموزش‌دیده به کار می‌افتد: context یک نقطهٔ آغاز را تعیین می‌کند و model مسیری از یک chunk بعدی محتمل به بعدی انتخاب می‌کند. نمای سه‌بعدی زیر هر دو لحظه را روی یک دستگاه مختصات نشان می‌دهد — یک تشبیه، نه ریاضی.',
     } },
     { t: 'key', text: {
       en: 'At every step, a language model predicts a plausible next chunk from the context — then lives with that choice as input to the next step. It predicts; it does not look answers up.',

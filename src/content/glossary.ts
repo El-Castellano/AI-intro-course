@@ -95,6 +95,22 @@ export const glossary: GlossaryEntry[] = [
     },
   },
   {
+    id: 'training',
+    term: { en: 'Training', fa: 'Training' },
+    def: {
+      en: 'The phase where a model adjusts its internal layout by seeing lots of examples. Shown here only as an analogy: dots settling into clusters, not the math.',
+      fa: 'مرحله‌ای که model چیدمان درونی خود را با دیدن نمونه‌های فراوان تنظیم می‌کند. اینجا فقط به‌صورت تشبیه نشان داده می‌شود: نقطه‌هایی که در خوشه‌ها جا می‌گیرند، نه ریاضی.',
+    },
+  },
+  {
+    id: 'inference',
+    term: { en: 'Inference', fa: 'Inference' },
+    def: {
+      en: 'Using a trained model: giving it a context and letting it choose likely next chunks, one step at a time. Analogy here: choosing a path between settled dots.',
+      fa: 'به‌کارگیری model آموزش‌دیده: دادن context و انتخاب chunk‌های بعدی محتمل، گام‌به‌گام. تشبیه اینجا: انتخاب مسیری میان نقطه‌های جا گرفته.',
+    },
+  },
+  {
     id: 'chain-of-thought',
     term: { en: 'Train of thought', fa: 'Train of thought' },
     def: {
